@@ -64,7 +64,7 @@ jobs:
         id: build
         run: bash ./build.sh --debug-key
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ steps.build.outputs.apk_name }}
           path: ${{ steps.build.outputs.apk }}
@@ -184,7 +184,7 @@ jobs:
           gh release create "$TAG" "$APK" "$(dirname "$APK")/SHA256SUMS" \
             --repo "$GITHUB_REPOSITORY" --title "RebuttonMi $TAG" --generate-notes --verify-tag
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ steps.build.outputs.apk_name }}
           path: ${{ steps.build.outputs.apk }}
