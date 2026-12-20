@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Kiosztásváltozatok -->
+    <string name="layout_global">Xiaomi – globális</string>
+    <string name="layout_global_desc">A legtöbb távirányító: Netflix és Prime Video gomb (valamint Mi/PatchWall, YouTube, Live TV, Hotstar, ha van)</string>
+    <string name="layout_russia">Xiaomi – Oroszország</string>
+    <string name="layout_russia_desc">Csak akkor válassza, ha a távirányítón ivi / Okko / Kinopoisk gomb van</string>
+
+    <!-- Gombnevek -->
+    <string name="btn_netflix">Netflix gomb</string>
+    <string name="btn_prime">Prime Video gomb</string>
+    <string name="btn_mi">Mi / PatchWall gomb</string>
+    <string name="btn_youtube">YouTube gomb</string>
+    <string name="btn_live">Live TV gomb</string>
+    <string name="btn_hotstar">Hotstar gomb</string>
+    <string name="btn_ivi">ivi gomb</string>
+    <string name="btn_okko">Okko gomb</string>
+    <string name="btn_kinopoisk">Kinopoisk gomb</string>
+    <string name="btn_rutube">Rutube gomb</string>
+    <string name="slot_generic">%1$d. gomb</string>
+
+    <!-- Általános -->
+    <string name="do_nothing">Ne történjen semmi</string>
+    <string name="app_not_installed">%1$s (nincs telepítve)</string>
+    <string name="next">Tovább</string>
+    <string name="back">Vissza</string>
+    <string name="finish">Befejezés</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ ütközés</string>
+    <string name="conflict_explain">⚠ Erre is reagál: %2$s (a(z) „%1$s” mögötti billentyűre). Az Android választást kínálhat, vagy ezt nyithatja meg helyette: %2$s. A javításhoz tiltsa le vagy távolítsa el: %2$s.</string>
+
+    <!-- Varázsló: üdvözlés -->
+    <string name="step_of">%1$d./%2$d. lépés</string>
+    <string name="welcome_title">Üdvözli a RebuttonMi</string>
+    <string name="welcome_body">A RebuttonMi segítségével kiválaszthatja, mit nyissanak meg a Xiaomi távirányító alkalmazásgombjai, például a Netflix és a Prime Video gomb.\n\nA Xiaomi rendszere elfogja ezeket a gombokat, mielőtt bármely alkalmazás látná őket, ezért a szokásos gombátállító alkalmazások nem tudják módosítani őket. A RebuttonMi egy kis billentyűkiosztást telepít a távirányítóhoz, amely előbb átnevezi a gombokat. Ezután az Android minden gombnyomást a RebuttonMi-nek ad át, amely megnyitja a kiválasztott alkalmazást.\n\nA beállítás néhány percig tart, és csak egyszer kell elvégezni.</string>
+    <string name="welcome_start">Beállítás indítása</string>
+
+    <!-- Varázsló: kiosztás -->
+    <string name="layout_title">Milyen távirányítója van?</string>
+    <string name="layout_body">Nézze meg a távirányító alkalmazásgombjait. Ha van rajta ivi, Okko vagy Kinopoisk gomb, válassza az Oroszország lehetőséget. Ellenkező esetben hagyja a globálist, akkor is, ha a tévé nyelve orosz. A következő lépések minden gombot tesztelnek, így a rossz választás könnyen kiderül.</string>
+    <string name="layout_suggested">A tévé szerinti távirányítótípus: %1$s.</string>
+    <string name="remote_unknown">ismeretlen</string>
+
+    <!-- Varázsló: csatlakozás -->
+    <string name="connect_title">Billentyűkiosztás telepítése</string>
+    <string name="connect_body">Az Android csak a rendszer hibakeresőjének engedi, hogy billentyűkiosztást rendeljen a távirányítóhoz. A RebuttonMi ezt egyszer, erről a tévéről el tudja végezni:\n\n1. Nyissa meg a Beállítások → Eszközbeállítások → Névjegy menüt, és kattintson 7-szer az „Android TV OS-build” elemre a Fejlesztői beállítások feloldásához.\n2. Lépjen vissza az Eszközbeállítások → Fejlesztői beállítások menübe, és kapcsolja be az „USB hibakeresés” lehetőséget. (Néhány más tévén ennek neve „Hálózati hibakeresés” vagy „ADB-hibakeresés”.)\n3. Térjen vissza ide, és nyomja meg a Csatlakozás gombot.</string>
+    <string name="open_settings">Beállítások megnyitása</string>
+    <string name="connect">Csatlakozás</string>
+    <string name="state_idle">Még nincs csatlakozva.</string>
+    <string name="state_connecting">Csatlakozás a tévé hibakeresőjéhez…</string>
+    <string name="state_waiting">Nyomja meg az „Engedélyezés” gombot a párbeszédablakban, és jelölje be a „Mindig engedélyezze erről a számítógépről” lehetőséget.</string>
+    <string name="state_running">Csatlakozva. A billentyűkiosztás telepítése…</string>
+    <string name="state_done">✓ A billentyűkiosztás telepítve van a távirányítóra.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">A kapcsolat elutasítva. Úgy tűnik, az „USB hibakeresés” ki van kapcsolva. Kapcsolja be a Fejlesztői beállításokban, és próbálja újra.</string>
+    <string name="err_denied">A kapcsolatot nem engedélyezték. Nyomja meg ismét a Csatlakozás gombot, és válassza az „Engedélyezés” lehetőséget a tévén.</string>
+    <string name="err_timeout">A hibakereső nem válaszol. Ellenőrizze, hogy be van-e kapcsolva az „USB hibakeresés”, majd próbálja újra.</string>
+    <string name="err_no_remote">Nem található Xiaomi távirányító. Győződjön meg róla, hogy a távirányító párosítva van, nyomja meg bármelyik gombját, majd próbálja újra.</string>
+    <string name="err_generic">Hiba történt: %1$s</string>
+    <string name="pc_toggle_show">Speciális: számítógépet használok</string>
+    <string name="pc_toggle_hide">Számítógépes útmutató elrejtése</string>
+    <string name="pc_body">Egy adb-vel rendelkező számítógépen csatlakozzon a tévéhez (adb connect &lt;tévé címe&gt;:5555), majd futtassa ezt a két sort (a másodikat az adb shell-ben):</string>
+    <string name="pc_continue">Lefuttattam, tovább</string>
+    <string name="connect_continue">Tovább</string>
+
+    <!-- Varázsló: gombteszt -->
+    <string name="test_title">Gombok tesztelése</string>
+    <string name="test_progress">%1$d./%2$d. gomb</string>
+    <string name="test_press">Most nyomja meg: %1$s</string>
+    <string name="test_waiting">Várakozás… %1$d mp</string>
+    <string name="test_ok">✓ Érzékelve.</string>
+    <string name="test_timeout">Nem érzékelhető. Nyomja meg az Újra gombot, vagy hagyja ki ezt a gombot.</string>
+    <string name="test_wrong">Ezt nyomta meg: %1$s. Ezt nyomja meg: %2$s.</string>
+    <string name="test_retry">Újra</string>
+    <string name="test_skip">Kihagyás (marad)</string>
+    <string name="test_missing">Az én távirányítómon nincs ilyen</string>
+    <string name="test_none_title">Egyetlen gomb sincs megerősítve</string>
+    <string name="test_none_body">Egyik gomb sem lett érzékelve. Lehet, hogy a billentyűkiosztás nincs telepítve. Lépjen vissza, és csatlakozzon újra, vagy használja a számítógépes parancsot.</string>
+
+    <!-- Varázsló: hozzárendelés -->
+    <string name="assign_title">Alkalmazások kiválasztása</string>
+    <string name="assign_body">Válasszon ki egy gombot, hogy megadja, melyik alkalmazást nyissa meg.</string>
+
+    <!-- Varázsló: kész -->
+    <string name="done_title">Minden kész</string>
+    <string name="done_body">A gombok készen állnak, és újraindítás után is működnek.\n\nAz „USB hibakeresés” lehetőséget most kikapcsolhatja a Fejlesztői beállításokban; a RebuttonMi-nek már nincs rá szüksége. Csak akkor kell újra, ha ismét futtatja a beállítást, vagy eltávolítja az átállítást.\n\nA választások módosításához nyissa meg a RebuttonMi-t az alkalmazáslistából.</string>
+    <string name="open_dev_settings">Fejlesztői beállítások megnyitása</string>
+
+    <!-- Beállítások -->
+    <string name="settings_subtitle">Válassza ki, mit nyisson meg a távirányító egyes gombja.</string>
+    <string name="settings_none">Még nincs beállított gomb. Futtassa a beállítást a távirányító teszteléséhez.</string>
+    <string name="show_all">Összes gomb megjelenítése</string>
+    <string name="show_confirmed">Csak a saját gombjaim</string>
+    <string name="not_confirmed">%1$s   (nincs tesztelve)</string>
+    <string name="run_setup">Beállítás újbóli futtatása</string>
+    <string name="remove">Átállítás eltávolítása</string>
+    <string name="check_status">Kiosztás állapotának ellenőrzése</string>
+    <string name="status_unknown">Kiosztás állapota: ismeretlen. Használja a „Kiosztás állapotának ellenőrzése” lehetőséget (az „USB hibakeresés” szükséges).</string>
+    <string name="status_applied">Kiosztás állapota: alkalmazva a távirányítóra: %1$s (ellenőrizve: %2$s).</string>
+    <string name="status_removed">Kiosztás állapota: nincs alkalmazva; a távirányító a Xiaomi alapértelmezett gombjait használja (ellenőrizve: %1$s).</string>
+    <string name="status_other">Kiosztás állapota: a távirányító másik kiosztást használ (ellenőrizve: %1$s).</string>
+    <string name="status_checking">Ellenőrzés…</string>
+    <string name="removing">Eltávolítás…</string>
+    <string name="remove_done">✓ Az átállítás eltávolítva. A gombok úgy működnek, mint korábban.</string>
+    <string name="adb_unreachable_title">A hibakereső nem érhető el</string>
+    <string name="adb_unreachable_body">%1$s\n\nKapcsolja be az „USB hibakeresés” lehetőséget a Fejlesztői beállításokban, és próbálja újra, vagy futtassa ezt egy számítógépről:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Ez a tévé csak párosítással működő „Vezeték nélküli hibakeresés” funkciót kínál, amelyet a RebuttonMi nem tud használni. Kapcsolja be inkább az „USB hibakeresés” lehetőséget, vagy használjon számítógépet.</string>
+
+    <!-- PatchWall = Lejátszás/Szünet -->
+    <string name="layout_global_media">Xiaomi – globális, PatchWall = Lejátszás/Szünet</string>
+    <string name="layout_russia_media">Xiaomi – Oroszország, PatchWall = Lejátszás/Szünet</string>
+    <string name="media_play_pause">▶❚❚ Lejátszás / Szünet (média)</string>
+    <string name="xiaomi_default">Xiaomi alapértelmezés (nincs változás)</string>
+    <string name="media_note">A Mi / PatchWall gomb a Lejátszás/Szünet médiagombként is működhet. Ezt választva a távirányító másik billentyűkiosztásra vált, amihez még egyszer szükség van az „USB hibakeresés” lehetőségre.</string>
+    <string name="switch_title">Billentyűkiosztás váltása</string>
+    <string name="retry">Újra</string>
+    <string name="cancel">Mégse</string>
+    <string name="pc_ran">Lefuttattam</string>
+
+    <!-- Kulcs ujjlenyomata (mint az „Engedélyezi az USB-hibakeresést?” rendszerablakban) -->
+    <string name="fingerprint">A RebuttonMi kulcsának ujjlenyomata:\n%1$s\nCsak akkor engedélyezze, ha az ujjlenyomat egyezik.</string>
+    <string name="fingerprint_pending">A RebuttonMi kulcsának előkészítése…</string>
+</resources>

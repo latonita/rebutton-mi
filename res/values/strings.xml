@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Layout variants -->
+    <string name="layout_global">Xiaomi – global</string>
+    <string name="layout_global_desc">Most remotes: Netflix and Prime Video buttons (also Mi/PatchWall, YouTube, Live TV, Hotstar if present)</string>
+    <string name="layout_russia">Xiaomi – Russia</string>
+    <string name="layout_russia_desc">Choose this only if your remote has ivi / Okko / Kinopoisk buttons</string>
+
+    <!-- Button labels -->
+    <string name="btn_netflix">Netflix button</string>
+    <string name="btn_prime">Prime Video button</string>
+    <string name="btn_mi">Mi / PatchWall button</string>
+    <string name="btn_youtube">YouTube button</string>
+    <string name="btn_live">Live TV button</string>
+    <string name="btn_hotstar">Hotstar button</string>
+    <string name="btn_ivi">ivi button</string>
+    <string name="btn_okko">Okko button</string>
+    <string name="btn_kinopoisk">Kinopoisk button</string>
+    <string name="btn_rutube">Rutube button</string>
+    <string name="slot_generic">Button %1$d</string>
+
+    <!-- Common -->
+    <string name="do_nothing">Do nothing</string>
+    <string name="app_not_installed">%1$s (not installed)</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="finish">Finish</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ conflict</string>
+    <string name="conflict_explain">⚠ %2$s also listens for the key behind the %1$s. Android may show a chooser or open %2$s instead. To fix it, disable or uninstall %2$s.</string>
+
+    <!-- Wizard: welcome -->
+    <string name="step_of">Step %1$d of %2$d</string>
+    <string name="welcome_title">Welcome to RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi lets you choose what the app buttons on your Xiaomi remote open, such as Netflix and Prime Video.\n\nXiaomi\'s system intercepts these buttons before any app can see them, so ordinary key remappers can\'t change them. RebuttonMi installs a small key layout for the remote that renames the buttons first. After that, Android hands each press to RebuttonMi, which opens the app you picked.\n\nSetup takes a few minutes and is needed only once.</string>
+    <string name="welcome_start">Start setup</string>
+
+    <!-- Wizard: layout -->
+    <string name="layout_title">Which remote do you have?</string>
+    <string name="layout_body">Look at the app buttons on your remote. If it has ivi, Okko or Kinopoisk buttons, choose Russia. Otherwise keep global, even if the TV is set to Russian. The next steps test each button, so a wrong choice is easy to spot.</string>
+    <string name="layout_suggested">Remote type reported by the TV: %1$s.</string>
+    <string name="remote_unknown">unknown</string>
+
+    <!-- Wizard: connect -->
+    <string name="connect_title">Install the key layout</string>
+    <string name="connect_body">Android lets only the system debugger assign a key layout to the remote. RebuttonMi can do it from this TV, once:\n\n1. Open Settings → Device Preferences → About and click \"Android TV OS build\" 7 times to unlock Developer options.\n2. Go back to Device Preferences → Developer options and turn on \"USB debugging\". (On some other TVs it is called \"Network debugging\" or \"ADB debugging\".)\n3. Come back here and press Connect.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="connect">Connect</string>
+    <string name="state_idle">Not connected yet.</string>
+    <string name="state_connecting">Connecting to this TV\'s debugger…</string>
+    <string name="state_waiting">Press \"Allow\" on the dialog, and tick \"Always allow from this computer\".</string>
+    <string name="state_running">Connected. Installing the key layout…</string>
+    <string name="state_done">✓ The key layout is installed on the remote.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Connection refused. USB debugging seems to be off. Turn it on in Developer options and try again.</string>
+    <string name="err_denied">The connection was not allowed. Press Connect again and choose \"Allow\" on the TV.</string>
+    <string name="err_timeout">No answer from the debugger. Check that USB debugging is on, then try again.</string>
+    <string name="err_no_remote">No Xiaomi remote found. Make sure the remote is paired and press any button on it, then try again.</string>
+    <string name="err_generic">Something went wrong: %1$s</string>
+    <string name="pc_toggle_show">Advanced: I\'ll use a PC</string>
+    <string name="pc_toggle_hide">Hide PC instructions</string>
+    <string name="pc_body">On a computer with adb, connect to the TV (adb connect &lt;TV address&gt;:5555), then run these two lines (the second one inside adb shell):</string>
+    <string name="pc_continue">I ran it, continue</string>
+    <string name="connect_continue">Continue</string>
+
+    <!-- Wizard: press test -->
+    <string name="test_title">Test the buttons</string>
+    <string name="test_progress">Button %1$d of %2$d</string>
+    <string name="test_press">Press the %1$s now</string>
+    <string name="test_waiting">Waiting… %1$d s</string>
+    <string name="test_ok">✓ Detected.</string>
+    <string name="test_timeout">Not detected. Press Retry and try again, or skip this button.</string>
+    <string name="test_wrong">That was the %1$s. Press the %2$s.</string>
+    <string name="test_retry">Retry</string>
+    <string name="test_skip">Skip (keep it)</string>
+    <string name="test_missing">My remote doesn\'t have it</string>
+    <string name="test_none_title">No buttons confirmed</string>
+    <string name="test_none_body">None of the buttons were detected. The key layout may not be installed. Go back and connect again, or use the PC command.</string>
+
+    <!-- Wizard: assign -->
+    <string name="assign_title">Choose apps</string>
+    <string name="assign_body">Select a button to choose the app it opens.</string>
+
+    <!-- Wizard: done -->
+    <string name="done_title">All set</string>
+    <string name="done_body">Your buttons are ready and keep working after a reboot.\n\nYou can turn USB debugging off again in Developer options; RebuttonMi does not need it any more. You need it again only to run setup again or to remove the remapping.\n\nOpen RebuttonMi from the apps list to change your choices.</string>
+    <string name="open_dev_settings">Open Developer options</string>
+
+    <!-- Settings -->
+    <string name="settings_subtitle">Choose what each remote button opens.</string>
+    <string name="settings_none">No buttons are set up yet. Run setup to test your remote.</string>
+    <string name="show_all">Show all buttons</string>
+    <string name="show_confirmed">Show only my buttons</string>
+    <string name="not_confirmed">%1$s   (not tested)</string>
+    <string name="run_setup">Run setup again</string>
+    <string name="remove">Remove remapping</string>
+    <string name="check_status">Check layout status</string>
+    <string name="status_unknown">Layout status: unknown. Use \"Check layout status\" (needs USB debugging).</string>
+    <string name="status_applied">Layout status: %1$s is applied to the remote (as of %2$s).</string>
+    <string name="status_removed">Layout status: not applied; the remote uses Xiaomi\'s default buttons (as of %1$s).</string>
+    <string name="status_other">Layout status: the remote uses a different layout (as of %1$s).</string>
+    <string name="status_checking">Checking…</string>
+    <string name="removing">Removing…</string>
+    <string name="remove_done">✓ Remapping removed. The buttons work as before.</string>
+    <string name="adb_unreachable_title">Can\'t reach the debugger</string>
+    <string name="adb_unreachable_body">%1$s\n\nTurn on USB debugging in Developer options and try again, or run this from a PC:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">This TV only offers \"Wireless debugging\" with pairing, which RebuttonMi can\'t use. Turn on \"USB debugging\" instead, or use a PC.</string>
+
+    <!-- PatchWall = Play/Pause -->
+    <string name="layout_global_media">Xiaomi – global, PatchWall = Play/Pause</string>
+    <string name="layout_russia_media">Xiaomi – Russia, PatchWall = Play/Pause</string>
+    <string name="media_play_pause">▶❚❚ Play / Pause (media)</string>
+    <string name="xiaomi_default">Xiaomi default (no change)</string>
+    <string name="media_note">The Mi / PatchWall button can also act as the media Play/Pause key. Choosing that switches the remote to a different key layout, which needs USB debugging once more.</string>
+    <string name="switch_title">Switching key layout</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="pc_ran">I ran it</string>
+
+    <!-- Key fingerprint (matches the system "Allow USB debugging?" dialog) -->
+    <string name="fingerprint">RebuttonMi\'s key fingerprint:\n%1$s\nAllow only if the fingerprint matches.</string>
+    <string name="fingerprint_pending">Preparing RebuttonMi\'s key…</string>
+</resources>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Layoutvarianter -->
+    <string name="layout_global">Xiaomi – global</string>
+    <string name="layout_global_desc">De flesta fjärrkontroller: knapparna Netflix och Prime Video (även Mi/PatchWall, YouTube, Live TV, Hotstar om de finns)</string>
+    <string name="layout_russia">Xiaomi – Ryssland</string>
+    <string name="layout_russia_desc">Välj detta bara om fjärrkontrollen har knappar för ivi / Okko / Kinopoisk</string>
+
+    <!-- Knappnamn -->
+    <string name="btn_netflix">Netflix-knappen</string>
+    <string name="btn_prime">Prime Video-knappen</string>
+    <string name="btn_mi">Mi/PatchWall-knappen</string>
+    <string name="btn_youtube">YouTube-knappen</string>
+    <string name="btn_live">Live TV-knappen</string>
+    <string name="btn_hotstar">Hotstar-knappen</string>
+    <string name="btn_ivi">ivi-knappen</string>
+    <string name="btn_okko">Okko-knappen</string>
+    <string name="btn_kinopoisk">Kinopoisk-knappen</string>
+    <string name="btn_rutube">Rutube-knappen</string>
+    <string name="slot_generic">Knapp %1$d</string>
+
+    <!-- Allmänt -->
+    <string name="do_nothing">Gör ingenting</string>
+    <string name="app_not_installed">%1$s (inte installerad)</string>
+    <string name="next">Nästa</string>
+    <string name="back">Tillbaka</string>
+    <string name="finish">Klar</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ konflikt</string>
+    <string name="conflict_explain">⚠ %2$s reagerar också på tangenten bakom ”%1$s”. Android kan visa ett val eller öppna %2$s i stället. Åtgärda det genom att inaktivera eller avinstallera %2$s.</string>
+
+    <!-- Guide: välkommen -->
+    <string name="step_of">Steg %1$d av %2$d</string>
+    <string name="welcome_title">Välkommen till RebuttonMi</string>
+    <string name="welcome_body">Med RebuttonMi väljer du vad appknapparna på din Xiaomi-fjärrkontroll öppnar, till exempel Netflix och Prime Video.\n\nXiaomis system fångar upp dessa knappar innan någon app ser dem, så vanliga appar för omkoppling av knappar kan inte ändra dem. RebuttonMi installerar en liten knapplayout för fjärrkontrollen som först byter namn på knapparna. Sedan skickar Android varje tryckning till RebuttonMi, som öppnar appen du har valt.\n\nInställningen tar några minuter och behövs bara en gång.</string>
+    <string name="welcome_start">Starta inställningen</string>
+
+    <!-- Guide: layout -->
+    <string name="layout_title">Vilken fjärrkontroll har du?</string>
+    <string name="layout_body">Titta på appknapparna på fjärrkontrollen. Om den har knappar för ivi, Okko eller Kinopoisk väljer du Ryssland. Annars behåller du global, även om tv:n är inställd på ryska. I nästa steg testas varje knapp, så ett felval märks lätt.</string>
+    <string name="layout_suggested">Fjärrkontrolltyp enligt tv:n: %1$s.</string>
+    <string name="remote_unknown">okänd</string>
+
+    <!-- Guide: anslut -->
+    <string name="connect_title">Installera knapplayouten</string>
+    <string name="connect_body">Android låter bara systemets felsökare tilldela fjärrkontrollen en knapplayout. RebuttonMi kan göra det från den här tv:n, en gång:\n\n1. Öppna Inställningar → Enhetsinställningar → Om och klicka 7 gånger på ”Underversion av Android TV:s operativsystem” för att låsa upp Utvecklaralternativ.\n2. Gå tillbaka till Enhetsinställningar → Utvecklaralternativ och aktivera ”USB-felsökning”. (På vissa andra tv-apparater heter det ”Nätverksfelsökning” eller ”ADB-felsökning”.)\n3. Kom tillbaka hit och tryck på Anslut.</string>
+    <string name="open_settings">Öppna Inställningar</string>
+    <string name="connect">Anslut</string>
+    <string name="state_idle">Inte ansluten än.</string>
+    <string name="state_connecting">Ansluter till tv:ns felsökare…</string>
+    <string name="state_waiting">Tryck på ”Tillåt” i dialogrutan och markera ”Tillåt alltid på den här datorn”.</string>
+    <string name="state_running">Ansluten. Installerar knapplayouten…</string>
+    <string name="state_done">✓ Knapplayouten är installerad på fjärrkontrollen.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Anslutningen nekades. ”USB-felsökning” verkar vara av. Aktivera det i Utvecklaralternativ och försök igen.</string>
+    <string name="err_denied">Anslutningen tilläts inte. Tryck på Anslut igen och välj ”Tillåt” på tv:n.</string>
+    <string name="err_timeout">Inget svar från felsökaren. Kontrollera att ”USB-felsökning” är på och försök igen.</string>
+    <string name="err_no_remote">Ingen Xiaomi-fjärrkontroll hittades. Kontrollera att fjärrkontrollen är parkopplad, tryck på valfri knapp på den och försök igen.</string>
+    <string name="err_generic">Något gick fel: %1$s</string>
+    <string name="pc_toggle_show">Avancerat: jag använder en dator</string>
+    <string name="pc_toggle_hide">Dölj datorinstruktioner</string>
+    <string name="pc_body">Anslut till tv:n från en dator med adb (adb connect &lt;tv-adress&gt;:5555) och kör sedan de här två raderna (den andra i adb shell):</string>
+    <string name="pc_continue">Klart, fortsätt</string>
+    <string name="connect_continue">Fortsätt</string>
+
+    <!-- Guide: knapptest -->
+    <string name="test_title">Testa knapparna</string>
+    <string name="test_progress">Knapp %1$d av %2$d</string>
+    <string name="test_press">Tryck nu på: %1$s</string>
+    <string name="test_waiting">Väntar… %1$d s</string>
+    <string name="test_ok">✓ Registrerad.</string>
+    <string name="test_timeout">Inte registrerad. Tryck på Försök igen, eller hoppa över knappen.</string>
+    <string name="test_wrong">Det var: %1$s. Tryck på: %2$s.</string>
+    <string name="test_retry">Försök igen</string>
+    <string name="test_skip">Hoppa över (behåll)</string>
+    <string name="test_missing">Min fjärrkontroll har ingen sådan</string>
+    <string name="test_none_title">Inga knappar bekräftade</string>
+    <string name="test_none_body">Ingen knapp registrerades. Knapplayouten är kanske inte installerad. Gå tillbaka och anslut igen, eller använd datorkommandot.</string>
+
+    <!-- Guide: tilldela -->
+    <string name="assign_title">Välj appar</string>
+    <string name="assign_body">Välj en knapp för att bestämma vilken app den öppnar.</string>
+
+    <!-- Guide: klart -->
+    <string name="done_title">Allt klart</string>
+    <string name="done_body">Knapparna är klara och fungerar även efter en omstart.\n\nDu kan stänga av ”USB-felsökning” i Utvecklaralternativ igen; RebuttonMi behöver det inte längre. Det behövs bara för att köra inställningen igen eller ta bort omkopplingen.\n\nÖppna RebuttonMi från applistan för att ändra dina val.</string>
+    <string name="open_dev_settings">Öppna Utvecklaralternativ</string>
+
+    <!-- Inställningar -->
+    <string name="settings_subtitle">Välj vad varje knapp på fjärrkontrollen öppnar.</string>
+    <string name="settings_none">Inga knappar är inställda än. Kör inställningen för att testa fjärrkontrollen.</string>
+    <string name="show_all">Visa alla knappar</string>
+    <string name="show_confirmed">Visa bara mina knappar</string>
+    <string name="not_confirmed">%1$s   (inte testad)</string>
+    <string name="run_setup">Kör inställningen igen</string>
+    <string name="remove">Ta bort omkoppling</string>
+    <string name="check_status">Kontrollera layoutstatus</string>
+    <string name="status_unknown">Layoutstatus: okänd. Använd ”Kontrollera layoutstatus” (kräver ”USB-felsökning”).</string>
+    <string name="status_applied">Layoutstatus: %1$s används på fjärrkontrollen (kontrollerat: %2$s).</string>
+    <string name="status_removed">Layoutstatus: inte tillämpad; fjärrkontrollen använder Xiaomis standardknappar (kontrollerat: %1$s).</string>
+    <string name="status_other">Layoutstatus: fjärrkontrollen använder en annan layout (kontrollerat: %1$s).</string>
+    <string name="status_checking">Kontrollerar…</string>
+    <string name="removing">Tar bort…</string>
+    <string name="remove_done">✓ Omkopplingen är borttagen. Knapparna fungerar som förut.</string>
+    <string name="adb_unreachable_title">Felsökaren går inte att nå</string>
+    <string name="adb_unreachable_body">%1$s\n\nAktivera ”USB-felsökning” i Utvecklaralternativ och försök igen, eller kör detta från en dator:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Den här tv:n erbjuder bara ”Trådlös felsökning” med parkoppling, som RebuttonMi inte kan använda. Aktivera ”USB-felsökning” i stället, eller använd en dator.</string>
+
+    <!-- PatchWall = Spela upp/Pausa -->
+    <string name="layout_global_media">Xiaomi – global, PatchWall = Spela upp/Pausa</string>
+    <string name="layout_russia_media">Xiaomi – Ryssland, PatchWall = Spela upp/Pausa</string>
+    <string name="media_play_pause">▶❚❚ Spela upp / Pausa (media)</string>
+    <string name="xiaomi_default">Xiaomis standard (ingen ändring)</string>
+    <string name="media_note">Mi/PatchWall-knappen kan också fungera som mediaknappen Spela upp/Pausa. Väljer du det byter fjärrkontrollen till en annan knapplayout, vilket kräver ”USB-felsökning” en gång till.</string>
+    <string name="switch_title">Byter knapplayout</string>
+    <string name="retry">Försök igen</string>
+    <string name="cancel">Avbryt</string>
+    <string name="pc_ran">Klart</string>
+
+    <!-- Nyckelns fingeravtryck (som i systemdialogen ”Vill du tillåta USB-felsökning?”) -->
+    <string name="fingerprint">Fingeravtryck för RebuttonMis nyckel:\n%1$s\nTillåt bara om fingeravtrycket stämmer.</string>
+    <string name="fingerprint_pending">Förbereder RebuttonMis nyckel…</string>
+</resources>

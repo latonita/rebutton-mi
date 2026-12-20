@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keyboard-layouts xmlns:android="http://schemas.android.com/apk/res/android">
+    <keyboard-layout
+        android:name="xiaomi_global"
+        android:label="@string/layout_global"
+        android:keyboardLayout="@raw/xiaomi_global" />
+    <keyboard-layout
+        android:name="xiaomi_global_media"
+        android:label="@string/layout_global_media"
+        android:keyboardLayout="@raw/xiaomi_global_media" />
+    <keyboard-layout
+        android:name="xiaomi_russia"
+        android:label="@string/layout_russia"
+        android:keyboardLayout="@raw/xiaomi_russia" />
+    <keyboard-layout
+        android:name="xiaomi_russia_media"
+        android:label="@string/layout_russia_media"
+        android:keyboardLayout="@raw/xiaomi_russia_media" />
+</keyboard-layouts>

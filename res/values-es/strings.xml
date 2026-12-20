@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Variantes de distribución -->
+    <string name="layout_global">Xiaomi – global</string>
+    <string name="layout_global_desc">La mayoría de los mandos: botones Netflix y Prime Video (y también Mi/PatchWall, YouTube, Live TV, Hotstar si los tiene)</string>
+    <string name="layout_russia">Xiaomi – Rusia</string>
+    <string name="layout_russia_desc">Elígelo solo si tu mando tiene botones ivi / Okko / Kinopoisk</string>
+
+    <!-- Nombres de botones -->
+    <string name="btn_netflix">Botón Netflix</string>
+    <string name="btn_prime">Botón Prime Video</string>
+    <string name="btn_mi">Botón Mi / PatchWall</string>
+    <string name="btn_youtube">Botón YouTube</string>
+    <string name="btn_live">Botón Live TV</string>
+    <string name="btn_hotstar">Botón Hotstar</string>
+    <string name="btn_ivi">Botón ivi</string>
+    <string name="btn_okko">Botón Okko</string>
+    <string name="btn_kinopoisk">Botón Kinopoisk</string>
+    <string name="btn_rutube">Botón Rutube</string>
+    <string name="slot_generic">Botón %1$d</string>
+
+    <!-- Común -->
+    <string name="do_nothing">No hacer nada</string>
+    <string name="app_not_installed">%1$s (no instalada)</string>
+    <string name="next">Siguiente</string>
+    <string name="back">Atrás</string>
+    <string name="finish">Finalizar</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ conflicto</string>
+    <string name="conflict_explain">⚠ %2$s también responde a la tecla de «%1$s». Android puede mostrar un selector o abrir %2$s. Para evitarlo, desactiva o desinstala %2$s.</string>
+
+    <!-- Asistente: bienvenida -->
+    <string name="step_of">Paso %1$d de %2$d</string>
+    <string name="welcome_title">Te damos la bienvenida a RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi te permite elegir qué abren los botones de apps de tu mando Xiaomi, como Netflix y Prime Video.\n\nEl sistema de Xiaomi intercepta estos botones antes que cualquier app, así que los reasignadores de teclas normales no pueden cambiarlos. RebuttonMi instala para el mando una pequeña distribución de teclas que primero les cambia el nombre. Después, Android pasa cada pulsación a RebuttonMi, que abre la app que hayas elegido.\n\nLa configuración tarda unos minutos y solo hay que hacerla una vez.</string>
+    <string name="welcome_start">Empezar</string>
+
+    <!-- Asistente: distribución -->
+    <string name="layout_title">¿Qué mando tienes?</string>
+    <string name="layout_body">Mira los botones de apps de tu mando. Si tiene botones ivi, Okko o Kinopoisk, elige Rusia. Si no, deja global, aunque la TV esté en ruso. En los siguientes pasos se prueba cada botón, así que un error se detecta fácilmente.</string>
+    <string name="layout_suggested">Tipo de mando según la TV: %1$s.</string>
+    <string name="remote_unknown">desconocido</string>
+
+    <!-- Asistente: conexión -->
+    <string name="connect_title">Instalar la distribución de teclas</string>
+    <string name="connect_body">Android solo permite al depurador del sistema asignar una distribución de teclas al mando. RebuttonMi puede hacerlo desde esta TV, una sola vez:\n\n1. Abre Ajustes → Preferencias del dispositivo → Información y pulsa 7 veces en «Compilación del SO de Android TV» para activar las Opciones para desarrolladores.\n2. Vuelve a Preferencias del dispositivo → Opciones para desarrolladores y activa «Depuración por USB». (En otras TV se llama «Depuración de red» o «Depuración ADB».)\n3. Vuelve aquí y pulsa Conectar.</string>
+    <string name="open_settings">Abrir Ajustes</string>
+    <string name="connect">Conectar</string>
+    <string name="state_idle">Aún no conectado.</string>
+    <string name="state_connecting">Conectando con el depurador de esta TV…</string>
+    <string name="state_waiting">Pulsa «Permitir» en el cuadro de diálogo y marca «Permitir siempre desde este ordenador».</string>
+    <string name="state_running">Conectado. Instalando la distribución de teclas…</string>
+    <string name="state_done">✓ La distribución de teclas está instalada en el mando.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Conexión rechazada. Parece que la depuración por USB está desactivada. Actívala en Opciones para desarrolladores y vuelve a intentarlo.</string>
+    <string name="err_denied">No se permitió la conexión. Pulsa Conectar de nuevo y elige «Permitir» en la TV.</string>
+    <string name="err_timeout">El depurador no responde. Comprueba que la depuración por USB está activada y vuelve a intentarlo.</string>
+    <string name="err_no_remote">No se encontró ningún mando Xiaomi. Comprueba que el mando está vinculado, pulsa cualquier botón y vuelve a intentarlo.</string>
+    <string name="err_generic">Algo ha fallado: %1$s</string>
+    <string name="pc_toggle_show">Avanzado: usaré un PC</string>
+    <string name="pc_toggle_hide">Ocultar instrucciones para PC</string>
+    <string name="pc_body">En un ordenador con adb, conéctate a la TV (adb connect &lt;dirección de la TV&gt;:5555) y ejecuta estas dos líneas (la segunda dentro de adb shell):</string>
+    <string name="pc_continue">Ya lo he ejecutado, continuar</string>
+    <string name="connect_continue">Continuar</string>
+
+    <!-- Asistente: prueba de botones -->
+    <string name="test_title">Probar los botones</string>
+    <string name="test_progress">Botón %1$d de %2$d</string>
+    <string name="test_press">Pulsa ahora: %1$s</string>
+    <string name="test_waiting">Esperando… %1$d s</string>
+    <string name="test_ok">✓ Detectado.</string>
+    <string name="test_timeout">No detectado. Pulsa Reintentar o salta este botón.</string>
+    <string name="test_wrong">Has pulsado: %1$s. Pulsa: %2$s.</string>
+    <string name="test_retry">Reintentar</string>
+    <string name="test_skip">Saltar (mantenerlo)</string>
+    <string name="test_missing">Mi mando no lo tiene</string>
+    <string name="test_none_title">Ningún botón confirmado</string>
+    <string name="test_none_body">No se detectó ningún botón. Puede que la distribución de teclas no esté instalada. Vuelve atrás y conéctate de nuevo, o usa el comando desde el PC.</string>
+
+    <!-- Asistente: asignación -->
+    <string name="assign_title">Elegir apps</string>
+    <string name="assign_body">Selecciona un botón para elegir la app que abre.</string>
+
+    <!-- Asistente: listo -->
+    <string name="done_title">Todo listo</string>
+    <string name="done_body">Tus botones están listos y siguen funcionando tras reiniciar.\n\nYa puedes desactivar la depuración por USB en Opciones para desarrolladores; RebuttonMi ya no la necesita. Solo la necesitarás para volver a configurar o para quitar la reasignación.\n\nAbre RebuttonMi desde la lista de apps para cambiar tus elecciones.</string>
+    <string name="open_dev_settings">Abrir Opciones para desarrolladores</string>
+
+    <!-- Ajustes -->
+    <string name="settings_subtitle">Elige qué abre cada botón del mando.</string>
+    <string name="settings_none">Aún no hay botones configurados. Inicia la configuración para probar tu mando.</string>
+    <string name="show_all">Mostrar todos los botones</string>
+    <string name="show_confirmed">Mostrar solo mis botones</string>
+    <string name="not_confirmed">%1$s   (sin probar)</string>
+    <string name="run_setup">Volver a configurar</string>
+    <string name="remove">Quitar reasignación</string>
+    <string name="check_status">Comprobar distribución</string>
+    <string name="status_unknown">Estado de la distribución: desconocido. Usa «Comprobar distribución» (requiere depuración por USB).</string>
+    <string name="status_applied">Estado de la distribución: %1$s está aplicada al mando (comprobado: %2$s).</string>
+    <string name="status_removed">Estado de la distribución: no aplicada; el mando usa los botones predeterminados de Xiaomi (comprobado: %1$s).</string>
+    <string name="status_other">Estado de la distribución: el mando usa otra distribución (comprobado: %1$s).</string>
+    <string name="status_checking">Comprobando…</string>
+    <string name="removing">Quitando…</string>
+    <string name="remove_done">✓ Reasignación quitada. Los botones funcionan como antes.</string>
+    <string name="adb_unreachable_title">No se puede acceder al depurador</string>
+    <string name="adb_unreachable_body">%1$s\n\nActiva la depuración por USB en Opciones para desarrolladores y vuelve a intentarlo, o ejecuta esto desde un PC:</string>
+    <string name="ok">Aceptar</string>
+    <string name="err_tls">Esta TV solo ofrece «Depuración inalámbrica» con vinculación, que RebuttonMi no puede usar. Activa «Depuración por USB» o usa un PC.</string>
+
+    <!-- PatchWall = Reproducir/Pausa -->
+    <string name="layout_global_media">Xiaomi – global, PatchWall = Reproducir/Pausa</string>
+    <string name="layout_russia_media">Xiaomi – Rusia, PatchWall = Reproducir/Pausa</string>
+    <string name="media_play_pause">▶❚❚ Reproducir / Pausa (multimedia)</string>
+    <string name="xiaomi_default">Predeterminado de Xiaomi (sin cambios)</string>
+    <string name="media_note">El botón Mi / PatchWall también puede funcionar como tecla multimedia Reproducir/Pausa. Al elegirlo, el mando cambia a otra distribución de teclas, lo que requiere la depuración por USB una vez más.</string>
+    <string name="switch_title">Cambiando la distribución de teclas</string>
+    <string name="retry">Reintentar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="pc_ran">Ya lo he ejecutado</string>
+
+    <!-- Huella digital de la clave (como en el diálogo del sistema «¿Permitir depuración por USB?») -->
+    <string name="fingerprint">Huella digital de la clave de RebuttonMi:\n%1$s\nPermite solo si la huella coincide.</string>
+    <string name="fingerprint_pending">Preparando la clave de RebuttonMi…</string>
+</resources>

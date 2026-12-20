@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Варыянты раскладкі -->
+    <string name="layout_global">Xiaomi – глабальны</string>
+    <string name="layout_global_desc">Большасць пультоў: кнопкі Netflix і Prime Video (а таксама Mi/PatchWall, YouTube, Live TV, Hotstar, калі ёсць)</string>
+    <string name="layout_russia">Xiaomi – Расія</string>
+    <string name="layout_russia_desc">Выбірайце, толькі калі на пульце ёсць кнопкі ivi / Okko / Kinopoisk</string>
+
+    <!-- Назвы кнопак -->
+    <string name="btn_netflix">Кнопка Netflix</string>
+    <string name="btn_prime">Кнопка Prime Video</string>
+    <string name="btn_mi">Кнопка Mi / PatchWall</string>
+    <string name="btn_youtube">Кнопка YouTube</string>
+    <string name="btn_live">Кнопка Live TV</string>
+    <string name="btn_hotstar">Кнопка Hotstar</string>
+    <string name="btn_ivi">Кнопка ivi</string>
+    <string name="btn_okko">Кнопка Okko</string>
+    <string name="btn_kinopoisk">Кнопка Kinopoisk</string>
+    <string name="btn_rutube">Кнопка Rutube</string>
+    <string name="slot_generic">Кнопка %1$d</string>
+
+    <!-- Агульнае -->
+    <string name="do_nothing">Нічога не рабіць</string>
+    <string name="app_not_installed">%1$s (не ўсталявана)</string>
+    <string name="next">Далей</string>
+    <string name="back">Назад</string>
+    <string name="finish">Гатова</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ канфлікт</string>
+    <string name="conflict_explain">⚠ На тую ж клавішу, што і «%1$s», рэагуе %2$s. Android можа паказаць выбар праграмы або адкрыць %2$s. Каб гэта выправіць, адключыце або выдаліце %2$s.</string>
+
+    <!-- Майстар: вітанне -->
+    <string name="step_of">Крок %1$d з %2$d</string>
+    <string name="welcome_title">Вітаем у RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi дазваляе выбраць, што адкрываюць кнопкі праграм на пульце Xiaomi, напрыклад Netflix і Prime Video.\n\nСістэма Xiaomi перахоплівае гэтыя кнопкі раней за любыя праграмы, таму звычайныя праграмы для перапрызначэння клавіш не могуць іх змяніць. RebuttonMi усталёўвае для пульта невялікую раскладку, якая загадзя перайменоўвае кнопкі. Пасля гэтага Android перадае кожнае націсканне ў RebuttonMi, а ён адкрывае выбраную вамі праграму.\n\nНаладжванне займае некалькі хвілін, і рабіць яго трэба адзін раз.</string>
+    <string name="welcome_start">Пачаць наладжванне</string>
+
+    <!-- Майстар: раскладка -->
+    <string name="layout_title">Які ў вас пульт?</string>
+    <string name="layout_body">Паглядзіце на кнопкі праграм на пульце. Калі на ім ёсць кнопкі ivi, Okko або Kinopoisk, выберыце «Расія». Інакш пакіньце глабальны варыянт, нават калі мова тэлевізара руская. Далей кожная кнопка правяраецца націсканнем, таму памылку будзе лёгка заўважыць.</string>
+    <string name="layout_suggested">Тып пульта паводле тэлевізара: %1$s.</string>
+    <string name="remote_unknown">невядомы</string>
+
+    <!-- Майстар: падключэнне -->
+    <string name="connect_title">Усталяванне раскладкі</string>
+    <string name="connect_body">Прызначыць пульту раскладку можа толькі сістэмны адладчык. RebuttonMi зробіць гэта проста з тэлевізара, адзін раз:\n\n1. Адкрыйце Налады → Налады прылады → Пра прыладу і націсніце «Зборка» 7 разоў, каб адкрыць Параметры распрацоўшчыка.\n2. Вярніцеся ў Налады прылады → Параметры распрацоўшчыка і ўключыце «Адладка па USB». (На некаторых іншых тэлевізарах яна называецца «Адладка па сетцы» або «Адладка ADB».)\n3. Вярніцеся сюды і націсніце «Падключыць».</string>
+    <string name="open_settings">Адкрыць налады</string>
+    <string name="connect">Падключыць</string>
+    <string name="state_idle">Яшчэ не падключана.</string>
+    <string name="state_connecting">Падключэнне да адладчыка тэлевізара…</string>
+    <string name="state_waiting">Націсніце «Дазволіць» у акне і адзначце «Заўсёды дазваляць з гэтага камп’ютара».</string>
+    <string name="state_running">Падключана. Усталяванне раскладкі…</string>
+    <string name="state_done">✓ Раскладка ўсталявана для пульта.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">У падключэнні адмоўлена. Падобна, адладка па USB выключана. Уключыце яе ў параметрах распрацоўшчыка і паспрабуйце зноў.</string>
+    <string name="err_denied">Падключэнне не дазволена. Націсніце «Падключыць» яшчэ раз і выберыце «Дазволіць» на тэлевізары.</string>
+    <string name="err_timeout">Адладчык не адказвае. Праверце, што адладка па USB ўключана, і паспрабуйце зноў.</string>
+    <string name="err_no_remote">Пульт Xiaomi не знойдзены. Пераканайцеся, што пульт спалучаны, націсніце на ім любую кнопку і паспрабуйце зноў.</string>
+    <string name="err_generic">Нешта пайшло не так: %1$s</string>
+    <string name="pc_toggle_show">Дадаткова: праз камп’ютар</string>
+    <string name="pc_toggle_hide">Схаваць інструкцыю для камп’ютара</string>
+    <string name="pc_body">На камп’ютары з adb падключыцеся да тэлевізара (adb connect &lt;адрас ТВ&gt;:5555) і выканайце гэтыя два радкі (другі — унутры adb shell):</string>
+    <string name="pc_continue">Выканана, далей</string>
+    <string name="connect_continue">Працягнуць</string>
+
+    <!-- Майстар: праверка кнопак -->
+    <string name="test_title">Праверка кнопак</string>
+    <string name="test_progress">Кнопка %1$d з %2$d</string>
+    <string name="test_press">Націсніце на пульце: %1$s</string>
+    <string name="test_waiting">Чаканне… %1$d с</string>
+    <string name="test_ok">✓ Націсканне атрымана.</string>
+    <string name="test_timeout">Націсканне не выяўлена. Націсніце «Паўтарыць» або прапусціце гэту кнопку.</string>
+    <string name="test_wrong">Атрымана: %1$s. Патрэбна: %2$s.</string>
+    <string name="test_retry">Паўтарыць</string>
+    <string name="test_skip">Прапусціць (пакінуць)</string>
+    <string name="test_missing">На маім пульце яе няма</string>
+    <string name="test_none_title">Ніводная кнопка не пацверджана</string>
+    <string name="test_none_body">Ніводнае націсканне не выяўлена. Магчыма, раскладка не ўсталявана. Вярніцеся назад і падключыцеся яшчэ раз або выканайце каманду з камп’ютара.</string>
+
+    <!-- Майстар: прызначэнне -->
+    <string name="assign_title">Выбар праграм</string>
+    <string name="assign_body">Выберыце кнопку, каб прызначыць ёй праграму.</string>
+
+    <!-- Майстар: гатова -->
+    <string name="done_title">Гатова</string>
+    <string name="done_body">Кнопкі наладжаны і будуць працаваць пасля перазапуску.\n\nАдладку па USB ў параметрах распрацоўшчыка цяпер можна выключыць: RebuttonMi яна больш не патрэбна. Яна спатрэбіцца, толькі каб зноў прайсці наладжванне або прыбраць перапрызначэнне.\n\nКаб змяніць праграмы, адкрыйце RebuttonMi са спіса праграм.</string>
+    <string name="open_dev_settings">Адкрыць параметры распрацоўшчыка</string>
+
+    <!-- Налады -->
+    <string name="settings_subtitle">Выберыце, што адкрывае кожная кнопка пульта.</string>
+    <string name="settings_none">Кнопкі яшчэ не наладжаны. Прайдзіце наладжванне, каб праверыць пульт.</string>
+    <string name="show_all">Паказаць усе кнопкі</string>
+    <string name="show_confirmed">Паказаць толькі мае кнопкі</string>
+    <string name="not_confirmed">%1$s   (не праверана)</string>
+    <string name="run_setup">Прайсці наладжванне зноў</string>
+    <string name="remove">Прыбраць перапрызначэнне</string>
+    <string name="check_status">Праверыць раскладку</string>
+    <string name="status_unknown">Стан раскладкі невядомы. Націсніце «Праверыць раскладку» (патрэбна адладка па USB).</string>
+    <string name="status_applied">Раскладка «%1$s» прызначана пульту (праверана: %2$s).</string>
+    <string name="status_removed">Раскладка не прызначана, кнопкі працуюць як у Xiaomi па змаўчанні (праверана: %1$s).</string>
+    <string name="status_other">Пульту прызначана іншая раскладка (праверана: %1$s).</string>
+    <string name="status_checking">Праверка…</string>
+    <string name="removing">Выдаленне…</string>
+    <string name="remove_done">✓ Перапрызначэнне прыбрана. Кнопкі працуюць як раней.</string>
+    <string name="adb_unreachable_title">Не ўдаецца падключыцца да адладчыка</string>
+    <string name="adb_unreachable_body">%1$s\n\nУключыце адладку па USB ў параметрах распрацоўшчыка і паспрабуйце зноў або выканайце з камп’ютара:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Гэты тэлевізар падтрымлівае толькі «Бесправадную адладку» са спалучэннем, з якой RebuttonMi не працуе. Уключыце замест яе «Адладку па USB» або скарыстайцеся камп’ютарам.</string>
+
+    <!-- PatchWall = прайграванне/паўза -->
+    <string name="layout_global_media">Xiaomi – глабальны, PatchWall = паўза</string>
+    <string name="layout_russia_media">Xiaomi – Расія, PatchWall = паўза</string>
+    <string name="media_play_pause">▶❚❚ Прайграванне / паўза</string>
+    <string name="xiaomi_default">Як у Xiaomi (не змяняць)</string>
+    <string name="media_note">Кнопку Mi / PatchWall можна зрабіць кнопкай прайгравання і паўзы. Для гэтага пульту прызначаецца іншая раскладка, і зноў спатрэбіцца адладка па USB.</string>
+    <string name="switch_title">Змена раскладкі</string>
+    <string name="retry">Паўтарыць</string>
+    <string name="cancel">Скасаваць</string>
+    <string name="pc_ran">Выканана</string>
+
+    <!-- Адбітак ключа (як у сістэмным акне «Дазволіць адладку па USB?») -->
+    <string name="fingerprint">Адбітак ключа RebuttonMi:\n%1$s\nДазваляйце, толькі калі адбітак супадае.</string>
+    <string name="fingerprint_pending">Падрыхтоўка ключа RebuttonMi…</string>
+</resources>

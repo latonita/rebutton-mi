@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Παραλλαγές διάταξης -->
+    <string name="layout_global">Xiaomi – διεθνές</string>
+    <string name="layout_global_desc">Τα περισσότερα τηλεχειριστήρια: κουμπιά Netflix και Prime Video (και Mi/PatchWall, YouTube, Live TV, Hotstar, αν υπάρχουν)</string>
+    <string name="layout_russia">Xiaomi – Ρωσία</string>
+    <string name="layout_russia_desc">Επιλέξτε το μόνο αν το τηλεχειριστήριο έχει κουμπιά ivi / Okko / Kinopoisk</string>
+
+    <!-- Ονόματα κουμπιών -->
+    <string name="btn_netflix">Κουμπί Netflix</string>
+    <string name="btn_prime">Κουμπί Prime Video</string>
+    <string name="btn_mi">Κουμπί Mi / PatchWall</string>
+    <string name="btn_youtube">Κουμπί YouTube</string>
+    <string name="btn_live">Κουμπί Live TV</string>
+    <string name="btn_hotstar">Κουμπί Hotstar</string>
+    <string name="btn_ivi">Κουμπί ivi</string>
+    <string name="btn_okko">Κουμπί Okko</string>
+    <string name="btn_kinopoisk">Κουμπί Kinopoisk</string>
+    <string name="btn_rutube">Κουμπί Rutube</string>
+    <string name="slot_generic">Κουμπί %1$d</string>
+
+    <!-- Κοινά -->
+    <string name="do_nothing">Καμία ενέργεια</string>
+    <string name="app_not_installed">%1$s (δεν είναι εγκατεστημένη)</string>
+    <string name="next">Επόμενο</string>
+    <string name="back">Πίσω</string>
+    <string name="finish">Τέλος</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ διένεξη</string>
+    <string name="conflict_explain">⚠ Η εφαρμογή %2$s ανταποκρίνεται επίσης στο πλήκτρο πίσω από το «%1$s». Το Android μπορεί να εμφανίσει επιλογή εφαρμογής ή να ανοίξει το %2$s. Για να το διορθώσετε, απενεργοποιήστε ή απεγκαταστήστε το %2$s.</string>
+
+    <!-- Οδηγός: καλωσόρισμα -->
+    <string name="step_of">Βήμα %1$d από %2$d</string>
+    <string name="welcome_title">Καλώς ορίσατε στο RebuttonMi</string>
+    <string name="welcome_body">Το RebuttonMi σάς επιτρέπει να επιλέξετε τι ανοίγουν τα κουμπιά εφαρμογών στο τηλεχειριστήριο Xiaomi, όπως το Netflix και το Prime Video.\n\nΤο σύστημα της Xiaomi παρεμβαίνει σε αυτά τα κουμπιά πριν τα δει οποιαδήποτε εφαρμογή, οπότε οι συνηθισμένες εφαρμογές αντιστοίχισης πλήκτρων δεν μπορούν να τα αλλάξουν. Το RebuttonMi εγκαθιστά για το τηλεχειριστήριο μια μικρή διάταξη πλήκτρων που πρώτα μετονομάζει τα κουμπιά. Μετά από αυτό, το Android στέλνει κάθε πάτημα στο RebuttonMi, το οποίο ανοίγει την εφαρμογή που επιλέξατε.\n\nΗ ρύθμιση διαρκεί λίγα λεπτά και χρειάζεται μόνο μία φορά.</string>
+    <string name="welcome_start">Έναρξη ρύθμισης</string>
+
+    <!-- Οδηγός: διάταξη -->
+    <string name="layout_title">Ποιο τηλεχειριστήριο έχετε;</string>
+    <string name="layout_body">Δείτε τα κουμπιά εφαρμογών στο τηλεχειριστήριο. Αν έχει κουμπιά ivi, Okko ή Kinopoisk, επιλέξτε Ρωσία. Διαφορετικά, αφήστε το διεθνές, ακόμη κι αν η τηλεόραση είναι ρυθμισμένη στα ρωσικά. Στα επόμενα βήματα ελέγχεται κάθε κουμπί, οπότε μια λάθος επιλογή φαίνεται εύκολα.</string>
+    <string name="layout_suggested">Τύπος τηλεχειριστηρίου σύμφωνα με την τηλεόραση: %1$s.</string>
+    <string name="remote_unknown">άγνωστος</string>
+
+    <!-- Οδηγός: σύνδεση -->
+    <string name="connect_title">Εγκατάσταση διάταξης πλήκτρων</string>
+    <string name="connect_body">Το Android επιτρέπει μόνο στο εργαλείο εντοπισμού σφαλμάτων του συστήματος να ορίσει διάταξη πλήκτρων στο τηλεχειριστήριο. Το RebuttonMi μπορεί να το κάνει από αυτήν την τηλεόραση, μία φορά:\n\n1. Ανοίξτε Ρυθμίσεις → Προτιμήσεις συσκευής → Πληροφορίες και κάντε κλικ 7 φορές στο «Έκδοση λειτουργικού συστήματος Android TV» για να ξεκλειδώσετε τις Επιλογές για προγραμματιστές.\n2. Επιστρέψτε στις Προτιμήσεις συσκευής → Επιλογές για προγραμματιστές και ενεργοποιήστε την επιλογή «Εντοπισμός σφαλμάτων USB». (Σε κάποιες άλλες τηλεοράσεις ονομάζεται «Εντοπισμός σφαλμάτων δικτύου» ή «Εντοπισμός σφαλμάτων ADB».)\n3. Επιστρέψτε εδώ και πατήστε Σύνδεση.</string>
+    <string name="open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="connect">Σύνδεση</string>
+    <string name="state_idle">Δεν έχει συνδεθεί ακόμη.</string>
+    <string name="state_connecting">Σύνδεση με το εργαλείο εντοπισμού σφαλμάτων της τηλεόρασης…</string>
+    <string name="state_waiting">Πατήστε «Να επιτρέπεται» στο παράθυρο και επιλέξτε «Να επιτρέπεται πάντα από αυτόν τον υπολογιστή».</string>
+    <string name="state_running">Συνδέθηκε. Εγκατάσταση διάταξης πλήκτρων…</string>
+    <string name="state_done">✓ Η διάταξη πλήκτρων εγκαταστάθηκε στο τηλεχειριστήριο.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Η σύνδεση απορρίφθηκε. Η επιλογή «Εντοπισμός σφαλμάτων USB» φαίνεται απενεργοποιημένη. Ενεργοποιήστε την στις Επιλογές για προγραμματιστές και δοκιμάστε ξανά.</string>
+    <string name="err_denied">Η σύνδεση δεν επιτράπηκε. Πατήστε ξανά Σύνδεση και επιλέξτε «Να επιτρέπεται» στην τηλεόραση.</string>
+    <string name="err_timeout">Καμία απάντηση από το εργαλείο εντοπισμού σφαλμάτων. Ελέγξτε ότι η επιλογή «Εντοπισμός σφαλμάτων USB» είναι ενεργή και δοκιμάστε ξανά.</string>
+    <string name="err_no_remote">Δεν βρέθηκε τηλεχειριστήριο Xiaomi. Βεβαιωθείτε ότι το τηλεχειριστήριο είναι συζευγμένο, πατήστε οποιοδήποτε κουμπί του και δοκιμάστε ξανά.</string>
+    <string name="err_generic">Κάτι πήγε στραβά: %1$s</string>
+    <string name="pc_toggle_show">Για προχωρημένους: θα χρησιμοποιήσω υπολογιστή</string>
+    <string name="pc_toggle_hide">Απόκρυψη οδηγιών για υπολογιστή</string>
+    <string name="pc_body">Σε έναν υπολογιστή με adb, συνδεθείτε στην τηλεόραση (adb connect &lt;διεύθυνση τηλεόρασης&gt;:5555) και εκτελέστε αυτές τις δύο γραμμές (τη δεύτερη μέσα στο adb shell):</string>
+    <string name="pc_continue">Εκτελέστηκε, συνέχεια</string>
+    <string name="connect_continue">Συνέχεια</string>
+
+    <!-- Οδηγός: δοκιμή κουμπιών -->
+    <string name="test_title">Δοκιμή κουμπιών</string>
+    <string name="test_progress">Κουμπί %1$d από %2$d</string>
+    <string name="test_press">Πατήστε τώρα: %1$s</string>
+    <string name="test_waiting">Αναμονή… %1$d δευτ.</string>
+    <string name="test_ok">✓ Εντοπίστηκε.</string>
+    <string name="test_timeout">Δεν εντοπίστηκε. Πατήστε Επανάληψη ή παραλείψτε αυτό το κουμπί.</string>
+    <string name="test_wrong">Πατήθηκε: %1$s. Πατήστε: %2$s.</string>
+    <string name="test_retry">Επανάληψη</string>
+    <string name="test_skip">Παράλειψη (διατήρηση)</string>
+    <string name="test_missing">Το τηλεχειριστήριό μου δεν το έχει</string>
+    <string name="test_none_title">Κανένα κουμπί δεν επιβεβαιώθηκε</string>
+    <string name="test_none_body">Δεν εντοπίστηκε κανένα κουμπί. Ίσως η διάταξη πλήκτρων δεν έχει εγκατασταθεί. Επιστρέψτε και συνδεθείτε ξανά ή χρησιμοποιήστε την εντολή από υπολογιστή.</string>
+
+    <!-- Οδηγός: αντιστοίχιση -->
+    <string name="assign_title">Επιλογή εφαρμογών</string>
+    <string name="assign_body">Επιλέξτε ένα κουμπί για να ορίσετε ποια εφαρμογή ανοίγει.</string>
+
+    <!-- Οδηγός: ολοκλήρωση -->
+    <string name="done_title">Όλα έτοιμα</string>
+    <string name="done_body">Τα κουμπιά σας είναι έτοιμα και συνεχίζουν να λειτουργούν μετά από επανεκκίνηση.\n\nΜπορείτε να απενεργοποιήσετε ξανά την επιλογή «Εντοπισμός σφαλμάτων USB» στις Επιλογές για προγραμματιστές· το RebuttonMi δεν τη χρειάζεται πλέον. Θα τη χρειαστείτε μόνο για να εκτελέσετε ξανά τη ρύθμιση ή για να καταργήσετε την αντιστοίχιση.\n\nΑνοίξτε το RebuttonMi από τη λίστα εφαρμογών για να αλλάξετε τις επιλογές σας.</string>
+    <string name="open_dev_settings">Άνοιγμα Επιλογών για προγραμματιστές</string>
+
+    <!-- Ρυθμίσεις -->
+    <string name="settings_subtitle">Επιλέξτε τι ανοίγει κάθε κουμπί του τηλεχειριστηρίου.</string>
+    <string name="settings_none">Δεν έχουν ρυθμιστεί κουμπιά ακόμη. Εκτελέστε τη ρύθμιση για να δοκιμάσετε το τηλεχειριστήριο.</string>
+    <string name="show_all">Εμφάνιση όλων των κουμπιών</string>
+    <string name="show_confirmed">Εμφάνιση μόνο των κουμπιών μου</string>
+    <string name="not_confirmed">%1$s   (δεν δοκιμάστηκε)</string>
+    <string name="run_setup">Επανάληψη ρύθμισης</string>
+    <string name="remove">Κατάργηση αντιστοίχισης</string>
+    <string name="check_status">Έλεγχος κατάστασης διάταξης</string>
+    <string name="status_unknown">Κατάσταση διάταξης: άγνωστη. Χρησιμοποιήστε τον «Έλεγχο κατάστασης διάταξης» (απαιτεί την επιλογή «Εντοπισμός σφαλμάτων USB»).</string>
+    <string name="status_applied">Κατάσταση διάταξης: στο τηλεχειριστήριο εφαρμόζεται η διάταξη %1$s (έλεγχος: %2$s).</string>
+    <string name="status_removed">Κατάσταση διάταξης: δεν εφαρμόζεται· το τηλεχειριστήριο χρησιμοποιεί τα προεπιλεγμένα κουμπιά της Xiaomi (έλεγχος: %1$s).</string>
+    <string name="status_other">Κατάσταση διάταξης: το τηλεχειριστήριο χρησιμοποιεί άλλη διάταξη (έλεγχος: %1$s).</string>
+    <string name="status_checking">Έλεγχος…</string>
+    <string name="removing">Κατάργηση…</string>
+    <string name="remove_done">✓ Η αντιστοίχιση καταργήθηκε. Τα κουμπιά λειτουργούν όπως πριν.</string>
+    <string name="adb_unreachable_title">Δεν είναι δυνατή η σύνδεση με το εργαλείο εντοπισμού σφαλμάτων</string>
+    <string name="adb_unreachable_body">%1$s\n\nΕνεργοποιήστε την επιλογή «Εντοπισμός σφαλμάτων USB» στις Επιλογές για προγραμματιστές και δοκιμάστε ξανά ή εκτελέστε αυτό από υπολογιστή:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Αυτή η τηλεόραση προσφέρει μόνο την επιλογή «Εντοπισμός σφαλμ. ασύρ. σύνδεσης» με σύζευξη, την οποία το RebuttonMi δεν μπορεί να χρησιμοποιήσει. Ενεργοποιήστε αντί γι\' αυτό την επιλογή «Εντοπισμός σφαλμάτων USB» ή χρησιμοποιήστε υπολογιστή.</string>
+
+    <!-- PatchWall = Αναπαραγωγή/Παύση -->
+    <string name="layout_global_media">Xiaomi – διεθνές, PatchWall = Αναπαραγωγή/Παύση</string>
+    <string name="layout_russia_media">Xiaomi – Ρωσία, PatchWall = Αναπαραγωγή/Παύση</string>
+    <string name="media_play_pause">▶❚❚ Αναπαραγωγή / Παύση (πολυμέσα)</string>
+    <string name="xiaomi_default">Προεπιλογή Xiaomi (χωρίς αλλαγή)</string>
+    <string name="media_note">Το κουμπί Mi / PatchWall μπορεί επίσης να λειτουργεί ως πλήκτρο πολυμέσων Αναπαραγωγή/Παύση. Αυτή η επιλογή αλλάζει τη διάταξη πλήκτρων του τηλεχειριστηρίου και απαιτεί ξανά την επιλογή «Εντοπισμός σφαλμάτων USB».</string>
+    <string name="switch_title">Αλλαγή διάταξης πλήκτρων</string>
+    <string name="retry">Επανάληψη</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="pc_ran">Εκτελέστηκε</string>
+
+    <!-- Αποτύπωμα κλειδιού (όπως στο παράθυρο συστήματος «Να επιτρέπεται ο εντοπισμός σφαλμάτων USB;») -->
+    <string name="fingerprint">Αποτύπωμα κλειδιού του RebuttonMi:\n%1$s\nΕπιτρέψτε μόνο αν το αποτύπωμα ταιριάζει.</string>
+    <string name="fingerprint_pending">Προετοιμασία κλειδιού του RebuttonMi…</string>
+</resources>

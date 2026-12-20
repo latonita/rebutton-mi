@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Varianti di layout -->
+    <string name="layout_global">Xiaomi – globale</string>
+    <string name="layout_global_desc">La maggior parte dei telecomandi: tasti Netflix e Prime Video (più Mi/PatchWall, YouTube, Live TV, Hotstar se presenti)</string>
+    <string name="layout_russia">Xiaomi – Russia</string>
+    <string name="layout_russia_desc">Sceglilo solo se il telecomando ha i tasti ivi / Okko / Kinopoisk</string>
+
+    <!-- Nomi dei tasti -->
+    <string name="btn_netflix">Tasto Netflix</string>
+    <string name="btn_prime">Tasto Prime Video</string>
+    <string name="btn_mi">Tasto Mi / PatchWall</string>
+    <string name="btn_youtube">Tasto YouTube</string>
+    <string name="btn_live">Tasto Live TV</string>
+    <string name="btn_hotstar">Tasto Hotstar</string>
+    <string name="btn_ivi">Tasto ivi</string>
+    <string name="btn_okko">Tasto Okko</string>
+    <string name="btn_kinopoisk">Tasto Kinopoisk</string>
+    <string name="btn_rutube">Tasto Rutube</string>
+    <string name="slot_generic">Tasto %1$d</string>
+
+    <!-- Comuni -->
+    <string name="do_nothing">Non fare nulla</string>
+    <string name="app_not_installed">%1$s (non installata)</string>
+    <string name="next">Avanti</string>
+    <string name="back">Indietro</string>
+    <string name="finish">Fine</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ conflitto</string>
+    <string name="conflict_explain">⚠ Anche %2$s risponde al tasto dietro «%1$s». Android potrebbe mostrare una scelta o aprire %2$s. Per risolvere, disattiva o disinstalla %2$s.</string>
+
+    <!-- Procedura: benvenuto -->
+    <string name="step_of">Passaggio %1$d di %2$d</string>
+    <string name="welcome_title">Benvenuto in RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi ti permette di scegliere cosa aprono i tasti delle app sul telecomando Xiaomi, come Netflix e Prime Video.\n\nIl sistema Xiaomi intercetta questi tasti prima che un\'app possa vederli, quindi le normali app di rimappatura non riescono a cambiarli. RebuttonMi installa per il telecomando un piccolo layout dei tasti che prima li rinomina. Da lì in poi Android passa ogni pressione a RebuttonMi, che apre l\'app che hai scelto.\n\nLa configurazione richiede pochi minuti e va fatta una sola volta.</string>
+    <string name="welcome_start">Avvia configurazione</string>
+
+    <!-- Procedura: layout -->
+    <string name="layout_title">Quale telecomando hai?</string>
+    <string name="layout_body">Guarda i tasti delle app sul telecomando. Se ha i tasti ivi, Okko o Kinopoisk, scegli Russia. Altrimenti lascia globale, anche se la TV è impostata in russo. Nei passaggi successivi ogni tasto viene provato, quindi un errore si nota subito.</string>
+    <string name="layout_suggested">Tipo di telecomando secondo la TV: %1$s.</string>
+    <string name="remote_unknown">sconosciuto</string>
+
+    <!-- Procedura: connessione -->
+    <string name="connect_title">Installa il layout dei tasti</string>
+    <string name="connect_body">Android consente solo al debugger di sistema di assegnare un layout dei tasti al telecomando. RebuttonMi può farlo da questa TV, una volta sola:\n\n1. Apri Impostazioni → Preferenze del dispositivo → Informazioni e fai clic 7 volte su «Build sistema operativo Android TV» per sbloccare le Opzioni sviluppatore.\n2. Torna a Preferenze del dispositivo → Opzioni sviluppatore e attiva «Debug USB». (Su altre TV si chiama «Debug di rete» o «Debug ADB».)\n3. Torna qui e premi Connetti.</string>
+    <string name="open_settings">Apri Impostazioni</string>
+    <string name="connect">Connetti</string>
+    <string name="state_idle">Non ancora connesso.</string>
+    <string name="state_connecting">Connessione al debugger di questa TV…</string>
+    <string name="state_waiting">Premi «Consenti» nella finestra e seleziona «Consenti sempre da questo computer».</string>
+    <string name="state_running">Connesso. Installazione del layout dei tasti…</string>
+    <string name="state_done">✓ Il layout dei tasti è installato sul telecomando.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Connessione rifiutata. Sembra che il debug USB sia disattivato. Attivalo in Opzioni sviluppatore e riprova.</string>
+    <string name="err_denied">La connessione non è stata consentita. Premi di nuovo Connetti e scegli «Consenti» sulla TV.</string>
+    <string name="err_timeout">Nessuna risposta dal debugger. Verifica che il debug USB sia attivo e riprova.</string>
+    <string name="err_no_remote">Nessun telecomando Xiaomi trovato. Assicurati che il telecomando sia associato, premi un tasto qualsiasi e riprova.</string>
+    <string name="err_generic">Si è verificato un problema: %1$s</string>
+    <string name="pc_toggle_show">Avanzate: userò un PC</string>
+    <string name="pc_toggle_hide">Nascondi istruzioni per PC</string>
+    <string name="pc_body">Su un computer con adb, connettiti alla TV (adb connect &lt;indirizzo TV&gt;:5555), poi esegui queste due righe (la seconda dentro adb shell):</string>
+    <string name="pc_continue">Fatto, continua</string>
+    <string name="connect_continue">Continua</string>
+
+    <!-- Procedura: prova dei tasti -->
+    <string name="test_title">Prova i tasti</string>
+    <string name="test_progress">Tasto %1$d di %2$d</string>
+    <string name="test_press">Premi ora: %1$s</string>
+    <string name="test_waiting">In attesa… %1$d s</string>
+    <string name="test_ok">✓ Rilevato.</string>
+    <string name="test_timeout">Non rilevato. Premi Riprova oppure salta questo tasto.</string>
+    <string name="test_wrong">Hai premuto: %1$s. Premi: %2$s.</string>
+    <string name="test_retry">Riprova</string>
+    <string name="test_skip">Salta (mantieni)</string>
+    <string name="test_missing">Il mio telecomando non ce l\'ha</string>
+    <string name="test_none_title">Nessun tasto confermato</string>
+    <string name="test_none_body">Nessun tasto è stato rilevato. Forse il layout dei tasti non è installato. Torna indietro e connettiti di nuovo, oppure usa il comando da PC.</string>
+
+    <!-- Procedura: assegnazione -->
+    <string name="assign_title">Scegli le app</string>
+    <string name="assign_body">Seleziona un tasto per scegliere l\'app che apre.</string>
+
+    <!-- Procedura: fine -->
+    <string name="done_title">Tutto pronto</string>
+    <string name="done_body">I tasti sono pronti e continuano a funzionare dopo un riavvio.\n\nPuoi disattivare di nuovo il Debug USB in Opzioni sviluppatore; RebuttonMi non ne ha più bisogno. Ti servirà solo per rifare la configurazione o per rimuovere la rimappatura.\n\nApri RebuttonMi dall\'elenco delle app per cambiare le tue scelte.</string>
+    <string name="open_dev_settings">Apri Opzioni sviluppatore</string>
+
+    <!-- Impostazioni -->
+    <string name="settings_subtitle">Scegli cosa apre ogni tasto del telecomando.</string>
+    <string name="settings_none">Nessun tasto ancora configurato. Avvia la configurazione per provare il telecomando.</string>
+    <string name="show_all">Mostra tutti i tasti</string>
+    <string name="show_confirmed">Mostra solo i miei tasti</string>
+    <string name="not_confirmed">%1$s   (non provato)</string>
+    <string name="run_setup">Rifai la configurazione</string>
+    <string name="remove">Rimuovi rimappatura</string>
+    <string name="check_status">Verifica stato layout</string>
+    <string name="status_unknown">Stato layout: sconosciuto. Usa «Verifica stato layout» (richiede il debug USB).</string>
+    <string name="status_applied">Stato layout: %1$s è applicato al telecomando (verificato: %2$s).</string>
+    <string name="status_removed">Stato layout: non applicato; il telecomando usa i tasti predefiniti Xiaomi (verificato: %1$s).</string>
+    <string name="status_other">Stato layout: il telecomando usa un altro layout (verificato: %1$s).</string>
+    <string name="status_checking">Verifica in corso…</string>
+    <string name="removing">Rimozione in corso…</string>
+    <string name="remove_done">✓ Rimappatura rimossa. I tasti funzionano come prima.</string>
+    <string name="adb_unreachable_title">Impossibile raggiungere il debugger</string>
+    <string name="adb_unreachable_body">%1$s\n\nAttiva il Debug USB in Opzioni sviluppatore e riprova, oppure esegui questo da un PC:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Questa TV offre solo il «Debug wireless» con accoppiamento, che RebuttonMi non può usare. Attiva invece il «Debug USB» oppure usa un PC.</string>
+
+    <!-- PatchWall = Riproduci/Pausa -->
+    <string name="layout_global_media">Xiaomi – globale, PatchWall = Riproduci/Pausa</string>
+    <string name="layout_russia_media">Xiaomi – Russia, PatchWall = Riproduci/Pausa</string>
+    <string name="media_play_pause">▶❚❚ Riproduci / Pausa (media)</string>
+    <string name="xiaomi_default">Predefinito Xiaomi (nessuna modifica)</string>
+    <string name="media_note">Il tasto Mi / PatchWall può fare anche da tasto multimediale Riproduci/Pausa. Sceglierlo fa passare il telecomando a un altro layout dei tasti, che richiede ancora una volta il Debug USB.</string>
+    <string name="switch_title">Cambio del layout dei tasti</string>
+    <string name="retry">Riprova</string>
+    <string name="cancel">Annulla</string>
+    <string name="pc_ran">Fatto</string>
+
+    <!-- Impronta della chiave (come nella finestra di sistema «Consentire il debug USB?») -->
+    <string name="fingerprint">Impronta della chiave di RebuttonMi:\n%1$s\nConsenti solo se l\'impronta corrisponde.</string>
+    <string name="fingerprint_pending">Preparazione della chiave di RebuttonMi…</string>
+</resources>

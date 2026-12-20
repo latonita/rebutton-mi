@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Variantes de disposition -->
+    <string name="layout_global">Xiaomi – international</string>
+    <string name="layout_global_desc">La plupart des télécommandes : boutons Netflix et Prime Video (et aussi Mi/PatchWall, YouTube, Live TV, Hotstar s\'ils existent)</string>
+    <string name="layout_russia">Xiaomi – Russie</string>
+    <string name="layout_russia_desc">À choisir seulement si votre télécommande a des boutons ivi / Okko / Kinopoisk</string>
+
+    <!-- Noms des boutons -->
+    <string name="btn_netflix">Bouton Netflix</string>
+    <string name="btn_prime">Bouton Prime Video</string>
+    <string name="btn_mi">Bouton Mi / PatchWall</string>
+    <string name="btn_youtube">Bouton YouTube</string>
+    <string name="btn_live">Bouton Live TV</string>
+    <string name="btn_hotstar">Bouton Hotstar</string>
+    <string name="btn_ivi">Bouton ivi</string>
+    <string name="btn_okko">Bouton Okko</string>
+    <string name="btn_kinopoisk">Bouton Kinopoisk</string>
+    <string name="btn_rutube">Bouton Rutube</string>
+    <string name="slot_generic">Bouton %1$d</string>
+
+    <!-- Commun -->
+    <string name="do_nothing">Ne rien faire</string>
+    <string name="app_not_installed">%1$s (non installée)</string>
+    <string name="next">Suivant</string>
+    <string name="back">Retour</string>
+    <string name="finish">Terminer</string>
+    <string name="row_value">%1$s :   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ conflit</string>
+    <string name="conflict_explain">⚠ %2$s écoute aussi la touche derrière « %1$s ». Android peut afficher un choix d\'application ou ouvrir %2$s à la place. Pour corriger cela, désactivez ou désinstallez %2$s.</string>
+
+    <!-- Assistant : accueil -->
+    <string name="step_of">Étape %1$d sur %2$d</string>
+    <string name="welcome_title">Bienvenue dans RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi vous permet de choisir ce qu\'ouvrent les boutons d\'applications de votre télécommande Xiaomi, comme Netflix et Prime Video.\n\nLe système Xiaomi intercepte ces boutons avant toute application, si bien que les outils de remappage de touches habituels ne peuvent pas les modifier. RebuttonMi installe pour la télécommande une petite disposition de touches qui renomme d\'abord les boutons. Ensuite, Android transmet chaque appui à RebuttonMi, qui ouvre l\'application choisie.\n\nLa configuration prend quelques minutes et ne se fait qu\'une fois.</string>
+    <string name="welcome_start">Commencer</string>
+
+    <!-- Assistant : disposition -->
+    <string name="layout_title">Quelle télécommande avez-vous ?</string>
+    <string name="layout_body">Regardez les boutons d\'applications de votre télécommande. S\'il y a des boutons ivi, Okko ou Kinopoisk, choisissez Russie. Sinon, gardez international, même si le téléviseur est en russe. Les étapes suivantes testent chaque bouton : une erreur se repère facilement.</string>
+    <string name="layout_suggested">Type de télécommande indiqué par le téléviseur : %1$s.</string>
+    <string name="remote_unknown">inconnu</string>
+
+    <!-- Assistant : connexion -->
+    <string name="connect_title">Installer la disposition de touches</string>
+    <string name="connect_body">Android ne laisse que le débogueur système attribuer une disposition de touches à la télécommande. RebuttonMi peut le faire depuis ce téléviseur, une seule fois :\n\n1. Ouvrez Paramètres → Préférences relatives à l\'appareil → À propos et cliquez 7 fois sur « Build Android TV » pour activer les Options pour les développeurs.\n2. Revenez à Préférences relatives à l\'appareil → Options pour les développeurs et activez « Débogage USB ». (Sur d\'autres téléviseurs, l\'option s\'appelle « Débogage réseau » ou « Débogage ADB ».)\n3. Revenez ici et appuyez sur Connecter.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="connect">Connecter</string>
+    <string name="state_idle">Pas encore connecté.</string>
+    <string name="state_connecting">Connexion au débogueur de ce téléviseur…</string>
+    <string name="state_waiting">Appuyez sur « Autoriser » dans la fenêtre et cochez « Toujours autoriser sur cet ordinateur ».</string>
+    <string name="state_running">Connecté. Installation de la disposition de touches…</string>
+    <string name="state_done">✓ La disposition de touches est installée sur la télécommande.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Connexion refusée. Le débogage USB semble désactivé. Activez-le dans les Options pour les développeurs et réessayez.</string>
+    <string name="err_denied">La connexion n\'a pas été autorisée. Appuyez de nouveau sur Connecter et choisissez « Autoriser » sur le téléviseur.</string>
+    <string name="err_timeout">Pas de réponse du débogueur. Vérifiez que le débogage USB est activé, puis réessayez.</string>
+    <string name="err_no_remote">Aucune télécommande Xiaomi trouvée. Vérifiez qu\'elle est associée, appuyez sur un de ses boutons, puis réessayez.</string>
+    <string name="err_generic">Un problème est survenu : %1$s</string>
+    <string name="pc_toggle_show">Avancé : je vais utiliser un PC</string>
+    <string name="pc_toggle_hide">Masquer les instructions PC</string>
+    <string name="pc_body">Sur un ordinateur avec adb, connectez-vous au téléviseur (adb connect &lt;adresse du téléviseur&gt;:5555), puis exécutez ces deux lignes (la seconde dans adb shell) :</string>
+    <string name="pc_continue">C\'est fait, continuer</string>
+    <string name="connect_continue">Continuer</string>
+
+    <!-- Assistant : test des boutons -->
+    <string name="test_title">Tester les boutons</string>
+    <string name="test_progress">Bouton %1$d sur %2$d</string>
+    <string name="test_press">Appuyez maintenant sur : %1$s</string>
+    <string name="test_waiting">En attente… %1$d s</string>
+    <string name="test_ok">✓ Détecté.</string>
+    <string name="test_timeout">Non détecté. Appuyez sur Réessayer, ou ignorez ce bouton.</string>
+    <string name="test_wrong">C\'était : %1$s. Appuyez sur : %2$s.</string>
+    <string name="test_retry">Réessayer</string>
+    <string name="test_skip">Ignorer (le garder)</string>
+    <string name="test_missing">Ma télécommande ne l\'a pas</string>
+    <string name="test_none_title">Aucun bouton confirmé</string>
+    <string name="test_none_body">Aucun bouton n\'a été détecté. La disposition de touches n\'est peut-être pas installée. Revenez en arrière et reconnectez-vous, ou utilisez la commande PC.</string>
+
+    <!-- Assistant : attribution -->
+    <string name="assign_title">Choisir les applications</string>
+    <string name="assign_body">Sélectionnez un bouton pour choisir l\'application qu\'il ouvre.</string>
+
+    <!-- Assistant : terminé -->
+    <string name="done_title">C\'est prêt</string>
+    <string name="done_body">Vos boutons sont prêts et continuent de fonctionner après un redémarrage.\n\nVous pouvez désactiver le Débogage USB dans les Options pour les développeurs ; RebuttonMi n\'en a plus besoin. Il ne sera nécessaire que pour relancer la configuration ou supprimer le remappage.\n\nOuvrez RebuttonMi depuis la liste des applications pour modifier vos choix.</string>
+    <string name="open_dev_settings">Ouvrir les Options pour les développeurs</string>
+
+    <!-- Paramètres -->
+    <string name="settings_subtitle">Choisissez ce qu\'ouvre chaque bouton de la télécommande.</string>
+    <string name="settings_none">Aucun bouton configuré pour l\'instant. Lancez la configuration pour tester votre télécommande.</string>
+    <string name="show_all">Afficher tous les boutons</string>
+    <string name="show_confirmed">Afficher seulement mes boutons</string>
+    <string name="not_confirmed">%1$s   (non testé)</string>
+    <string name="run_setup">Relancer la configuration</string>
+    <string name="remove">Supprimer le remappage</string>
+    <string name="check_status">Vérifier la disposition</string>
+    <string name="status_unknown">État de la disposition : inconnu. Utilisez « Vérifier la disposition » (nécessite le débogage USB).</string>
+    <string name="status_applied">État de la disposition : %1$s est appliquée à la télécommande (vérifié le %2$s).</string>
+    <string name="status_removed">État de la disposition : non appliquée ; la télécommande utilise les boutons Xiaomi par défaut (vérifié le %1$s).</string>
+    <string name="status_other">État de la disposition : la télécommande utilise une autre disposition (vérifié le %1$s).</string>
+    <string name="status_checking">Vérification…</string>
+    <string name="removing">Suppression…</string>
+    <string name="remove_done">✓ Remappage supprimé. Les boutons fonctionnent comme avant.</string>
+    <string name="adb_unreachable_title">Impossible de joindre le débogueur</string>
+    <string name="adb_unreachable_body">%1$s\n\nActivez le Débogage USB dans les Options pour les développeurs et réessayez, ou exécutez ceci depuis un PC :</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Ce téléviseur ne propose que le « Débogage via Wi-Fi » avec association, que RebuttonMi ne peut pas utiliser. Activez plutôt le « Débogage USB », ou utilisez un PC.</string>
+
+    <!-- PatchWall = Lecture/Pause -->
+    <string name="layout_global_media">Xiaomi – international, PatchWall = Lecture/Pause</string>
+    <string name="layout_russia_media">Xiaomi – Russie, PatchWall = Lecture/Pause</string>
+    <string name="media_play_pause">▶❚❚ Lecture / Pause (média)</string>
+    <string name="xiaomi_default">Xiaomi par défaut (aucun changement)</string>
+    <string name="media_note">Le bouton Mi / PatchWall peut aussi servir de touche média Lecture/Pause. Ce choix fait passer la télécommande à une autre disposition de touches, ce qui demande encore une fois le Débogage USB.</string>
+    <string name="switch_title">Changement de disposition</string>
+    <string name="retry">Réessayer</string>
+    <string name="cancel">Annuler</string>
+    <string name="pc_ran">C\'est fait</string>
+
+    <!-- Empreinte de la clé (comme dans la fenêtre système « Autoriser le débogage USB ? ») -->
+    <string name="fingerprint">Empreinte de la clé de RebuttonMi :\n%1$s\nN\'autorisez que si l\'empreinte correspond.</string>
+    <string name="fingerprint_pending">Préparation de la clé de RebuttonMi…</string>
+</resources>

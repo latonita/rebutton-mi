@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Düzen seçenekleri -->
+    <string name="layout_global">Xiaomi – global</string>
+    <string name="layout_global_desc">Çoğu kumanda: Netflix ve Prime Video düğmeleri (varsa Mi/PatchWall, YouTube, Live TV, Hotstar da)</string>
+    <string name="layout_russia">Xiaomi – Rusya</string>
+    <string name="layout_russia_desc">Bunu yalnızca kumandanızda ivi / Okko / Kinopoisk düğmeleri varsa seçin</string>
+
+    <!-- Düğme adları -->
+    <string name="btn_netflix">Netflix düğmesi</string>
+    <string name="btn_prime">Prime Video düğmesi</string>
+    <string name="btn_mi">Mi / PatchWall düğmesi</string>
+    <string name="btn_youtube">YouTube düğmesi</string>
+    <string name="btn_live">Live TV düğmesi</string>
+    <string name="btn_hotstar">Hotstar düğmesi</string>
+    <string name="btn_ivi">ivi düğmesi</string>
+    <string name="btn_okko">Okko düğmesi</string>
+    <string name="btn_kinopoisk">Kinopoisk düğmesi</string>
+    <string name="btn_rutube">Rutube düğmesi</string>
+    <string name="slot_generic">Düğme %1$d</string>
+
+    <!-- Ortak -->
+    <string name="do_nothing">Hiçbir şey yapma</string>
+    <string name="app_not_installed">%1$s (yüklü değil)</string>
+    <string name="next">İleri</string>
+    <string name="back">Geri</string>
+    <string name="finish">Bitir</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ çakışma</string>
+    <string name="conflict_explain">⚠ \"%1$s\" ile aynı tuşu dinleyen başka bir uygulama var: %2$s. Android bir seçim ekranı gösterebilir veya bunun yerine şunu açabilir: %2$s. Sorunu çözmek için devre dışı bırakın veya kaldırın: %2$s.</string>
+
+    <!-- Sihirbaz: hoş geldiniz -->
+    <string name="step_of">Adım %1$d / %2$d</string>
+    <string name="welcome_title">RebuttonMi\'ye hoş geldiniz</string>
+    <string name="welcome_body">RebuttonMi, Xiaomi kumandanızdaki Netflix ve Prime Video gibi uygulama düğmelerinin neyi açacağını seçmenizi sağlar.\n\nXiaomi sistemi bu düğmeleri herhangi bir uygulamadan önce yakalar, bu yüzden sıradan tuş eşleme uygulamaları onları değiştiremez. RebuttonMi, kumanda için düğmeleri önce yeniden adlandıran küçük bir tuş düzeni yükler. Bundan sonra Android her basışı RebuttonMi\'ye iletir, o da seçtiğiniz uygulamayı açar.\n\nKurulum birkaç dakika sürer ve yalnızca bir kez gerekir.</string>
+    <string name="welcome_start">Kurulumu başlat</string>
+
+    <!-- Sihirbaz: düzen -->
+    <string name="layout_title">Hangi kumandaya sahipsiniz?</string>
+    <string name="layout_body">Kumandanızdaki uygulama düğmelerine bakın. ivi, Okko veya Kinopoisk düğmeleri varsa Rusya\'yı seçin. Yoksa TV Rusça olarak ayarlı olsa bile global seçeneğini koruyun. Sonraki adımlarda her düğme test edilir, bu yüzden yanlış seçim kolayca fark edilir.</string>
+    <string name="layout_suggested">TV\'nin bildirdiği kumanda türü: %1$s.</string>
+    <string name="remote_unknown">bilinmiyor</string>
+
+    <!-- Sihirbaz: bağlantı -->
+    <string name="connect_title">Tuş düzenini yükleyin</string>
+    <string name="connect_body">Android, kumandaya tuş düzeni atamaya yalnızca sistem hata ayıklayıcısının izin verir. RebuttonMi bunu bu TV\'den bir kez yapabilir:\n\n1. Ayarlar → Cihaz Tercihleri → Hakkında\'yı açın ve Geliştirici seçeneklerinin kilidini açmak için \"Android TV OS derlemesi\" öğesine 7 kez tıklayın.\n2. Cihaz Tercihleri → Geliştirici seçenekleri\'ne geri dönün ve \"USB hata ayıklaması\" seçeneğini açın. (Bazı diğer TV\'lerde bunun adı \"Ağ hata ayıklama\" veya \"ADB hata ayıklama\" olabilir.)\n3. Buraya geri dönün ve Bağlan\'a basın.</string>
+    <string name="open_settings">Ayarları aç</string>
+    <string name="connect">Bağlan</string>
+    <string name="state_idle">Henüz bağlanmadı.</string>
+    <string name="state_connecting">Bu TV\'nin hata ayıklayıcısına bağlanılıyor…</string>
+    <string name="state_waiting">İletişim kutusunda \"İzin ver\"e basın ve \"Bu bilgisayardan her zaman izin ver\" seçeneğini işaretleyin.</string>
+    <string name="state_running">Bağlandı. Tuş düzeni yükleniyor…</string>
+    <string name="state_done">✓ Tuş düzeni kumandaya yüklendi.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Bağlantı reddedildi. \"USB hata ayıklaması\" seçeneği kapalı görünüyor. Geliştirici seçeneklerinden açıp tekrar deneyin.</string>
+    <string name="err_denied">Bağlantıya izin verilmedi. Bağlan\'a tekrar basın ve TV\'de \"İzin ver\"i seçin.</string>
+    <string name="err_timeout">Hata ayıklayıcıdan yanıt yok. \"USB hata ayıklaması\" seçeneğinin açık olduğunu kontrol edip tekrar deneyin.</string>
+    <string name="err_no_remote">Xiaomi kumanda bulunamadı. Kumandanın eşlendiğinden emin olun, üzerindeki herhangi bir düğmeye basın ve tekrar deneyin.</string>
+    <string name="err_generic">Bir sorun oluştu: %1$s</string>
+    <string name="pc_toggle_show">Gelişmiş: Bilgisayar kullanacağım</string>
+    <string name="pc_toggle_hide">Bilgisayar talimatlarını gizle</string>
+    <string name="pc_body">adb yüklü bir bilgisayarda TV\'ye bağlanın (adb connect &lt;TV adresi&gt;:5555), ardından şu iki satırı çalıştırın (ikincisini adb shell içinde):</string>
+    <string name="pc_continue">Çalıştırıldı, devam et</string>
+    <string name="connect_continue">Devam</string>
+
+    <!-- Sihirbaz: düğme testi -->
+    <string name="test_title">Düğmeleri test edin</string>
+    <string name="test_progress">Düğme %1$d / %2$d</string>
+    <string name="test_press">Şimdi basın: %1$s</string>
+    <string name="test_waiting">Bekleniyor… %1$d sn</string>
+    <string name="test_ok">✓ Algılandı.</string>
+    <string name="test_timeout">Algılanmadı. Tekrar dene\'ye basın veya bu düğmeyi atlayın.</string>
+    <string name="test_wrong">Basılan: %1$s. Basmanız gereken: %2$s.</string>
+    <string name="test_retry">Tekrar dene</string>
+    <string name="test_skip">Atla (koru)</string>
+    <string name="test_missing">Kumandamda bu yok</string>
+    <string name="test_none_title">Hiçbir düğme onaylanmadı</string>
+    <string name="test_none_body">Düğmelerin hiçbiri algılanmadı. Tuş düzeni yüklenmemiş olabilir. Geri dönüp tekrar bağlanın veya bilgisayar komutunu kullanın.</string>
+
+    <!-- Sihirbaz: atama -->
+    <string name="assign_title">Uygulamaları seçin</string>
+    <string name="assign_body">Açacağı uygulamayı seçmek için bir düğme seçin.</string>
+
+    <!-- Sihirbaz: bitti -->
+    <string name="done_title">Hazır</string>
+    <string name="done_body">Düğmeleriniz hazır ve yeniden başlatmadan sonra da çalışır.\n\n\"USB hata ayıklaması\" seçeneğini artık Geliştirici seçeneklerinden kapatabilirsiniz; RebuttonMi\'nin buna ihtiyacı yok. Yalnızca kurulumu yeniden çalıştırmak veya yeniden eşlemeyi kaldırmak için tekrar gerekir.\n\nSeçimlerinizi değiştirmek için RebuttonMi\'yi uygulama listesinden açın.</string>
+    <string name="open_dev_settings">Geliştirici seçeneklerini aç</string>
+
+    <!-- Ayarlar -->
+    <string name="settings_subtitle">Kumandanın her düğmesinin neyi açacağını seçin.</string>
+    <string name="settings_none">Henüz ayarlanmış düğme yok. Kumandanızı test etmek için kurulumu çalıştırın.</string>
+    <string name="show_all">Tüm düğmeleri göster</string>
+    <string name="show_confirmed">Yalnızca benim düğmelerimi göster</string>
+    <string name="not_confirmed">%1$s   (test edilmedi)</string>
+    <string name="run_setup">Kurulumu yeniden çalıştır</string>
+    <string name="remove">Yeniden eşlemeyi kaldır</string>
+    <string name="check_status">Düzen durumunu kontrol et</string>
+    <string name="status_unknown">Düzen durumu: bilinmiyor. \"Düzen durumunu kontrol et\"i kullanın (\"USB hata ayıklaması\" gerekir).</string>
+    <string name="status_applied">Düzen durumu: kumandaya uygulanan düzen: %1$s (kontrol: %2$s).</string>
+    <string name="status_removed">Düzen durumu: uygulanmadı; kumanda Xiaomi\'nin varsayılan düğmelerini kullanıyor (kontrol: %1$s).</string>
+    <string name="status_other">Düzen durumu: kumanda farklı bir düzen kullanıyor (kontrol: %1$s).</string>
+    <string name="status_checking">Kontrol ediliyor…</string>
+    <string name="removing">Kaldırılıyor…</string>
+    <string name="remove_done">✓ Yeniden eşleme kaldırıldı. Düğmeler eskisi gibi çalışıyor.</string>
+    <string name="adb_unreachable_title">Hata ayıklayıcıya ulaşılamıyor</string>
+    <string name="adb_unreachable_body">%1$s\n\nGeliştirici seçeneklerinden \"USB hata ayıklaması\" seçeneğini açıp tekrar deneyin veya bunu bir bilgisayardan çalıştırın:</string>
+    <string name="ok">Tamam</string>
+    <string name="err_tls">Bu TV yalnızca eşlemeli \"Kablosuz hata ayıklama\" sunuyor ve RebuttonMi bunu kullanamaz. Bunun yerine \"USB hata ayıklaması\" seçeneğini açın veya bilgisayar kullanın.</string>
+
+    <!-- PatchWall = Oynat/Duraklat -->
+    <string name="layout_global_media">Xiaomi – global, PatchWall = Oynat/Duraklat</string>
+    <string name="layout_russia_media">Xiaomi – Rusya, PatchWall = Oynat/Duraklat</string>
+    <string name="media_play_pause">▶❚❚ Oynat / Duraklat (medya)</string>
+    <string name="xiaomi_default">Xiaomi varsayılanı (değişiklik yok)</string>
+    <string name="media_note">Mi / PatchWall düğmesi, Oynat/Duraklat medya tuşu olarak da çalışabilir. Bunu seçmek kumandayı farklı bir tuş düzenine geçirir; bunun için bir kez daha \"USB hata ayıklaması\" seçeneği gerekir.</string>
+    <string name="switch_title">Tuş düzeni değiştiriliyor</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="cancel">İptal</string>
+    <string name="pc_ran">Çalıştırıldı</string>
+
+    <!-- Anahtar parmak izi (sistemdeki "USB hata ayıklamaya izin verilsin mi?" iletişim kutusundaki gibi) -->
+    <string name="fingerprint">RebuttonMi anahtar parmak izi:\n%1$s\nYalnızca parmak izi eşleşiyorsa izin verin.</string>
+    <string name="fingerprint_pending">RebuttonMi anahtarı hazırlanıyor…</string>
+</resources>

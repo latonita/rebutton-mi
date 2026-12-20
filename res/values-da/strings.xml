@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Layoutvarianter -->
+    <string name="layout_global">Xiaomi – global</string>
+    <string name="layout_global_desc">De fleste fjernbetjeninger: Netflix- og Prime Video-knap (samt Mi/PatchWall, YouTube, Live TV, Hotstar, hvis de findes)</string>
+    <string name="layout_russia">Xiaomi – Rusland</string>
+    <string name="layout_russia_desc">Vælg kun dette, hvis din fjernbetjening har knapper til ivi / Okko / Kinopoisk</string>
+
+    <!-- Knapnavne -->
+    <string name="btn_netflix">Netflix-knap</string>
+    <string name="btn_prime">Prime Video-knap</string>
+    <string name="btn_mi">Mi / PatchWall-knap</string>
+    <string name="btn_youtube">YouTube-knap</string>
+    <string name="btn_live">Live TV-knap</string>
+    <string name="btn_hotstar">Hotstar-knap</string>
+    <string name="btn_ivi">ivi-knap</string>
+    <string name="btn_okko">Okko-knap</string>
+    <string name="btn_kinopoisk">Kinopoisk-knap</string>
+    <string name="btn_rutube">Rutube-knap</string>
+    <string name="slot_generic">Knap %1$d</string>
+
+    <!-- Fælles -->
+    <string name="do_nothing">Gør ingenting</string>
+    <string name="app_not_installed">%1$s (ikke installeret)</string>
+    <string name="next">Næste</string>
+    <string name="back">Tilbage</string>
+    <string name="finish">Udfør</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ konflikt</string>
+    <string name="conflict_explain">⚠ %2$s lytter også efter tasten bag \"%1$s\". Android viser måske et valg eller åbner %2$s i stedet. Løs det ved at deaktivere eller afinstallere %2$s.</string>
+
+    <!-- Guide: velkommen -->
+    <string name="step_of">Trin %1$d af %2$d</string>
+    <string name="welcome_title">Velkommen til RebuttonMi</string>
+    <string name="welcome_body">Med RebuttonMi vælger du, hvad appknapperne på din Xiaomi-fjernbetjening åbner, f.eks. Netflix og Prime Video.\n\nXiaomis system opfanger disse knapper, før nogen app kan se dem, så almindelige apps til omtildeling af taster kan ikke ændre dem. RebuttonMi installerer et lille tastaturlayout til fjernbetjeningen, som først omdøber knapperne. Derefter sender Android hvert tryk videre til RebuttonMi, som åbner den app, du har valgt.\n\nKonfigurationen tager et par minutter og skal kun udføres én gang.</string>
+    <string name="welcome_start">Start konfigurationen</string>
+
+    <!-- Guide: layout -->
+    <string name="layout_title">Hvilken fjernbetjening har du?</string>
+    <string name="layout_body">Se på appknapperne på din fjernbetjening. Hvis den har knapper til ivi, Okko eller Kinopoisk, skal du vælge Rusland. Ellers skal du beholde global, også selvom tv\'et er indstillet til russisk. De næste trin tester hver knap, så et forkert valg er let at opdage.</string>
+    <string name="layout_suggested">Fjernbetjeningstype ifølge tv\'et: %1$s.</string>
+    <string name="remote_unknown">ukendt</string>
+
+    <!-- Guide: forbindelse -->
+    <string name="connect_title">Installer tastaturlayoutet</string>
+    <string name="connect_body">Android lader kun systemets fejlretningsværktøj tildele fjernbetjeningen et tastaturlayout. RebuttonMi kan gøre det fra dette tv, én gang:\n\n1. Åbn Indstillinger → Enhedspræferencer → Om, og klik 7 gange på \"Android TV OS-build\" for at låse op for Indstillinger for udviklere.\n2. Gå tilbage til Enhedspræferencer → Indstillinger for udviklere, og slå \"USB-fejlretning\" til. (På nogle andre tv\'er hedder det \"Netværksfejlretning\" eller \"ADB-fejlretning\".)\n3. Kom tilbage hertil, og tryk på Opret forbindelse.</string>
+    <string name="open_settings">Åbn Indstillinger</string>
+    <string name="connect">Opret forbindelse</string>
+    <string name="state_idle">Ikke forbundet endnu.</string>
+    <string name="state_connecting">Opretter forbindelse til dette tv\'s fejlretningsværktøj…</string>
+    <string name="state_waiting">Tryk på \"Tillad\" i dialogboksen, og markér \"Tillad altid fra denne computer\".</string>
+    <string name="state_running">Forbundet. Installerer tastaturlayoutet…</string>
+    <string name="state_done">✓ Tastaturlayoutet er installeret på fjernbetjeningen.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Forbindelsen blev afvist. USB-fejlretning ser ud til at være slået fra. Slå det til i Indstillinger for udviklere, og prøv igen.</string>
+    <string name="err_denied">Forbindelsen blev ikke tilladt. Tryk på Opret forbindelse igen, og vælg \"Tillad\" på tv\'et.</string>
+    <string name="err_timeout">Intet svar fra fejlretningsværktøjet. Tjek, at USB-fejlretning er slået til, og prøv igen.</string>
+    <string name="err_no_remote">Der blev ikke fundet nogen Xiaomi-fjernbetjening. Sørg for, at fjernbetjeningen er parret, tryk på en vilkårlig knap på den, og prøv igen.</string>
+    <string name="err_generic">Noget gik galt: %1$s</string>
+    <string name="pc_toggle_show">Avanceret: Jeg bruger en pc</string>
+    <string name="pc_toggle_hide">Skjul pc-vejledning</string>
+    <string name="pc_body">Opret forbindelse til tv\'et fra en computer med adb (adb connect &lt;tv-adresse&gt;:5555), og kør derefter disse to linjer (den anden inde i adb shell):</string>
+    <string name="pc_continue">Kørt, fortsæt</string>
+    <string name="connect_continue">Fortsæt</string>
+
+    <!-- Guide: knaptest -->
+    <string name="test_title">Test knapperne</string>
+    <string name="test_progress">Knap %1$d af %2$d</string>
+    <string name="test_press">Tryk nu: %1$s</string>
+    <string name="test_waiting">Venter… %1$d sek.</string>
+    <string name="test_ok">✓ Registreret.</string>
+    <string name="test_timeout">Ikke registreret. Tryk på Prøv igen, eller spring denne knap over.</string>
+    <string name="test_wrong">Det var: %1$s. Tryk: %2$s.</string>
+    <string name="test_retry">Prøv igen</string>
+    <string name="test_skip">Spring over (behold)</string>
+    <string name="test_missing">Min fjernbetjening har den ikke</string>
+    <string name="test_none_title">Ingen knapper bekræftet</string>
+    <string name="test_none_body">Ingen af knapperne blev registreret. Tastaturlayoutet er måske ikke installeret. Gå tilbage, og opret forbindelse igen, eller brug pc-kommandoen.</string>
+
+    <!-- Guide: tildeling -->
+    <string name="assign_title">Vælg apps</string>
+    <string name="assign_body">Vælg en knap for at bestemme, hvilken app den åbner.</string>
+
+    <!-- Guide: færdig -->
+    <string name="done_title">Alt er klar</string>
+    <string name="done_body">Dine knapper er klar og virker også efter genstart.\n\nDu kan slå USB-fejlretning fra igen i Indstillinger for udviklere; RebuttonMi har ikke brug for det længere. Du skal kun bruge det igen for at køre konfigurationen igen eller fjerne omtildelingen.\n\nÅbn RebuttonMi fra applisten for at ændre dine valg.</string>
+    <string name="open_dev_settings">Åbn Indstillinger for udviklere</string>
+
+    <!-- Indstillinger -->
+    <string name="settings_subtitle">Vælg, hvad hver knap på fjernbetjeningen åbner.</string>
+    <string name="settings_none">Ingen knapper er konfigureret endnu. Kør konfigurationen for at teste din fjernbetjening.</string>
+    <string name="show_all">Vis alle knapper</string>
+    <string name="show_confirmed">Vis kun mine knapper</string>
+    <string name="not_confirmed">%1$s   (ikke testet)</string>
+    <string name="run_setup">Kør konfigurationen igen</string>
+    <string name="remove">Fjern omtildeling</string>
+    <string name="check_status">Tjek layoutstatus</string>
+    <string name="status_unknown">Layoutstatus: ukendt. Brug \"Tjek layoutstatus\" (kræver USB-fejlretning).</string>
+    <string name="status_applied">Layoutstatus: %1$s er anvendt på fjernbetjeningen (tjekket: %2$s).</string>
+    <string name="status_removed">Layoutstatus: ikke anvendt; fjernbetjeningen bruger Xiaomis standardknapper (tjekket: %1$s).</string>
+    <string name="status_other">Layoutstatus: fjernbetjeningen bruger et andet layout (tjekket: %1$s).</string>
+    <string name="status_checking">Tjekker…</string>
+    <string name="removing">Fjerner…</string>
+    <string name="remove_done">✓ Omtildelingen er fjernet. Knapperne virker som før.</string>
+    <string name="adb_unreachable_title">Kan ikke få forbindelse til fejlretningsværktøjet</string>
+    <string name="adb_unreachable_body">%1$s\n\nSlå USB-fejlretning til i Indstillinger for udviklere, og prøv igen, eller kør dette fra en pc:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Dette tv tilbyder kun \"Trådløs fejlfinding\" med parring, som RebuttonMi ikke kan bruge. Slå \"USB-fejlretning\" til i stedet, eller brug en pc.</string>
+
+    <!-- PatchWall = Afspil/Pause -->
+    <string name="layout_global_media">Xiaomi – global, PatchWall = Afspil/Pause</string>
+    <string name="layout_russia_media">Xiaomi – Rusland, PatchWall = Afspil/Pause</string>
+    <string name="media_play_pause">▶❚❚ Afspil / Pause (medier)</string>
+    <string name="xiaomi_default">Xiaomi-standard (ingen ændring)</string>
+    <string name="media_note">Mi / PatchWall-knappen kan også fungere som medietasten Afspil/Pause. Dette valg skifter fjernbetjeningen til et andet tastaturlayout, hvilket kræver USB-fejlretning én gang til.</string>
+    <string name="switch_title">Skifter tastaturlayout</string>
+    <string name="retry">Prøv igen</string>
+    <string name="cancel">Annuller</string>
+    <string name="pc_ran">Kørt</string>
+
+    <!-- Nøglens fingeraftryk (som i systemdialogen "Vil du tillade USB-fejlretning?") -->
+    <string name="fingerprint">Fingeraftryk for RebuttonMi-nøglen:\n%1$s\nTillad kun, hvis fingeraftrykket stemmer.</string>
+    <string name="fingerprint_pending">Klargør RebuttonMi-nøglen…</string>
+</resources>

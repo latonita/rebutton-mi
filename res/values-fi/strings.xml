@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Asetteluvaihtoehdot -->
+    <string name="layout_global">Xiaomi – maailmanlaajuinen</string>
+    <string name="layout_global_desc">Useimmat kaukosäätimet: Netflix- ja Prime Video -painikkeet (lisäksi Mi/PatchWall, YouTube, Live TV, Hotstar, jos ne löytyvät)</string>
+    <string name="layout_russia">Xiaomi – Venäjä</string>
+    <string name="layout_russia_desc">Valitse tämä vain, jos kaukosäätimessä on ivi / Okko / Kinopoisk -painikkeet</string>
+
+    <!-- Painikkeiden nimet -->
+    <string name="btn_netflix">Netflix-painike</string>
+    <string name="btn_prime">Prime Video -painike</string>
+    <string name="btn_mi">Mi/PatchWall-painike</string>
+    <string name="btn_youtube">YouTube-painike</string>
+    <string name="btn_live">Live TV -painike</string>
+    <string name="btn_hotstar">Hotstar-painike</string>
+    <string name="btn_ivi">ivi-painike</string>
+    <string name="btn_okko">Okko-painike</string>
+    <string name="btn_kinopoisk">Kinopoisk-painike</string>
+    <string name="btn_rutube">Rutube-painike</string>
+    <string name="slot_generic">Painike %1$d</string>
+
+    <!-- Yleiset -->
+    <string name="do_nothing">Älä tee mitään</string>
+    <string name="app_not_installed">%1$s (ei asennettu)</string>
+    <string name="next">Seuraava</string>
+    <string name="back">Takaisin</string>
+    <string name="finish">Valmis</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ ristiriita</string>
+    <string name="conflict_explain">⚠ Myös %2$s reagoi näppäimeen, joka on kohteen ”%1$s” takana. Android voi näyttää valintaikkunan tai avata sen sijaan sovelluksen %2$s. Korjaa tämä poistamalla sovellus %2$s käytöstä tai poistamalla sen asennus.</string>
+
+    <!-- Ohjattu asennus: tervetuloa -->
+    <string name="step_of">Vaihe %1$d/%2$d</string>
+    <string name="welcome_title">Tervetuloa RebuttonMi-sovellukseen</string>
+    <string name="welcome_body">RebuttonMi\'n avulla voit valita, mitä Xiaomi-kaukosäätimen sovelluspainikkeet avaavat, esimerkiksi Netflix ja Prime Video.\n\nXiaomin järjestelmä sieppaa nämä painikkeet ennen kuin mikään sovellus näkee ne, joten tavalliset näppäinten uudelleenmääritykset eivät voi muuttaa niitä. RebuttonMi asentaa kaukosäätimelle pienen näppäinasettelun, joka nimeää painikkeet ensin uudelleen. Sen jälkeen Android välittää jokaisen painalluksen RebuttonMi\'lle, joka avaa valitsemasi sovelluksen.\n\nMääritys kestää muutaman minuutin, ja se tehdään vain kerran.</string>
+    <string name="welcome_start">Aloita määritys</string>
+
+    <!-- Ohjattu asennus: asettelu -->
+    <string name="layout_title">Mikä kaukosäädin sinulla on?</string>
+    <string name="layout_body">Katso kaukosäätimen sovelluspainikkeita. Jos siinä on ivi-, Okko- tai Kinopoisk-painikkeet, valitse Venäjä. Muuten pidä maailmanlaajuinen, vaikka TV:n kieli olisi venäjä. Seuraavissa vaiheissa jokainen painike testataan, joten väärä valinta huomataan helposti.</string>
+    <string name="layout_suggested">Kaukosäätimen tyyppi TV:n mukaan: %1$s.</string>
+    <string name="remote_unknown">tuntematon</string>
+
+    <!-- Ohjattu asennus: yhdistäminen -->
+    <string name="connect_title">Asenna näppäinasettelu</string>
+    <string name="connect_body">Android sallii vain järjestelmän virheenkorjaimen määrittää kaukosäätimelle näppäinasettelun. RebuttonMi voi tehdä sen tältä TV:ltä, kerran:\n\n1. Avaa Asetukset → Laitteen asetukset → Tietoja ja klikkaa ”Android TV ‑käyttöjärjestelmän koontiversio” 7 kertaa, niin Kehittäjäasetukset avautuvat.\n2. Palaa kohtaan Laitteen asetukset → Kehittäjäasetukset ja ota käyttöön ”USB-vianetsintä”. (Joissakin muissa televisioissa sen nimi on ”Verkon vianetsintä” tai ”ADB-vianetsintä”.)\n3. Palaa tänne ja paina Yhdistä.</string>
+    <string name="open_settings">Avaa Asetukset</string>
+    <string name="connect">Yhdistä</string>
+    <string name="state_idle">Ei vielä yhdistetty.</string>
+    <string name="state_connecting">Yhdistetään tämän TV:n virheenkorjaimeen…</string>
+    <string name="state_waiting">Paina ikkunassa ”Salli” ja valitse ”Salli aina tällä tietokoneella”.</string>
+    <string name="state_running">Yhdistetty. Asennetaan näppäinasettelua…</string>
+    <string name="state_done">✓ Näppäinasettelu on asennettu kaukosäätimelle.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Yhteys hylättiin. ”USB-vianetsintä” näyttää olevan pois päältä. Ota se käyttöön Kehittäjäasetuksissa ja yritä uudelleen.</string>
+    <string name="err_denied">Yhteyttä ei sallittu. Paina Yhdistä uudelleen ja valitse TV:ssä ”Salli”.</string>
+    <string name="err_timeout">Virheenkorjain ei vastaa. Tarkista, että ”USB-vianetsintä” on päällä, ja yritä uudelleen.</string>
+    <string name="err_no_remote">Xiaomi-kaukosäädintä ei löytynyt. Varmista, että kaukosäädin on pariliitetty, paina mitä tahansa sen painiketta ja yritä uudelleen.</string>
+    <string name="err_generic">Jokin meni vikaan: %1$s</string>
+    <string name="pc_toggle_show">Lisäasetus: käytän tietokonetta</string>
+    <string name="pc_toggle_hide">Piilota tietokoneohjeet</string>
+    <string name="pc_body">Yhdistä TV:hen tietokoneelta, jossa on adb (adb connect &lt;TV:n osoite&gt;:5555), ja suorita nämä kaksi riviä (toinen adb shellin sisällä):</string>
+    <string name="pc_continue">Suoritettu, jatka</string>
+    <string name="connect_continue">Jatka</string>
+
+    <!-- Ohjattu asennus: painiketesti -->
+    <string name="test_title">Testaa painikkeet</string>
+    <string name="test_progress">Painike %1$d/%2$d</string>
+    <string name="test_press">Paina nyt: %1$s</string>
+    <string name="test_waiting">Odotetaan… %1$d s</string>
+    <string name="test_ok">✓ Tunnistettu.</string>
+    <string name="test_timeout">Ei tunnistettu. Paina Yritä uudelleen tai ohita tämä painike.</string>
+    <string name="test_wrong">Painoit: %1$s. Paina: %2$s.</string>
+    <string name="test_retry">Yritä uudelleen</string>
+    <string name="test_skip">Ohita (säilytä)</string>
+    <string name="test_missing">Kaukosäätimessäni ei ole tätä</string>
+    <string name="test_none_title">Yhtään painiketta ei vahvistettu</string>
+    <string name="test_none_body">Yhtään painiketta ei tunnistettu. Näppäinasettelu ei ehkä ole asennettu. Palaa takaisin ja yhdistä uudelleen tai käytä tietokonekomentoa.</string>
+
+    <!-- Ohjattu asennus: määritys -->
+    <string name="assign_title">Valitse sovellukset</string>
+    <string name="assign_body">Valitse painike ja sitten sovellus, jonka se avaa.</string>
+
+    <!-- Ohjattu asennus: valmis -->
+    <string name="done_title">Valmista</string>
+    <string name="done_body">Painikkeet ovat valmiina ja toimivat myös uudelleenkäynnistyksen jälkeen.\n\nVoit nyt poistaa asetuksen ”USB-vianetsintä” käytöstä Kehittäjäasetuksissa; RebuttonMi ei tarvitse sitä enää. Sitä tarvitaan vain, jos teet määrityksen uudelleen tai poistat uudelleenmäärityksen.\n\nAvaa RebuttonMi sovellusluettelosta, jos haluat muuttaa valintojasi.</string>
+    <string name="open_dev_settings">Avaa Kehittäjäasetukset</string>
+
+    <!-- Asetukset -->
+    <string name="settings_subtitle">Valitse, mitä kukin kaukosäätimen painike avaa.</string>
+    <string name="settings_none">Painikkeita ei ole vielä määritetty. Testaa kaukosäädin suorittamalla määritys.</string>
+    <string name="show_all">Näytä kaikki painikkeet</string>
+    <string name="show_confirmed">Näytä vain omat painikkeet</string>
+    <string name="not_confirmed">%1$s   (ei testattu)</string>
+    <string name="run_setup">Suorita määritys uudelleen</string>
+    <string name="remove">Poista uudelleenmääritys</string>
+    <string name="check_status">Tarkista asettelun tila</string>
+    <string name="status_unknown">Asettelun tila: tuntematon. Valitse ”Tarkista asettelun tila” (vaatii asetuksen ”USB-vianetsintä”).</string>
+    <string name="status_applied">Asettelun tila: %1$s on käytössä kaukosäätimessä (tarkistettu: %2$s).</string>
+    <string name="status_removed">Asettelun tila: ei käytössä; kaukosäädin käyttää Xiaomin oletuspainikkeita (tarkistettu: %1$s).</string>
+    <string name="status_other">Asettelun tila: kaukosäädin käyttää eri asettelua (tarkistettu: %1$s).</string>
+    <string name="status_checking">Tarkistetaan…</string>
+    <string name="removing">Poistetaan…</string>
+    <string name="remove_done">✓ Uudelleenmääritys poistettu. Painikkeet toimivat kuten ennen.</string>
+    <string name="adb_unreachable_title">Virheenkorjaimeen ei saada yhteyttä</string>
+    <string name="adb_unreachable_body">%1$s\n\nOta ”USB-vianetsintä” käyttöön Kehittäjäasetuksissa ja yritä uudelleen, tai suorita tämä tietokoneelta:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Tässä TV:ssä on vain pariliitosta vaativa ”Langaton virheenkorjaus”, jota RebuttonMi ei voi käyttää. Ota sen sijaan käyttöön ”USB-vianetsintä” tai käytä tietokonetta.</string>
+
+    <!-- PatchWall = Toista/Tauko -->
+    <string name="layout_global_media">Xiaomi – maailmanlaajuinen, PatchWall = Toista/Tauko</string>
+    <string name="layout_russia_media">Xiaomi – Venäjä, PatchWall = Toista/Tauko</string>
+    <string name="media_play_pause">▶❚❚ Toista / Tauko (media)</string>
+    <string name="xiaomi_default">Xiaomin oletus (ei muutosta)</string>
+    <string name="media_note">Mi/PatchWall-painike voi toimia myös Toista/Tauko-medianäppäimenä. Tämä valinta vaihtaa kaukosäätimen toiseen näppäinasetteluun, mikä vaatii vielä kerran asetuksen ”USB-vianetsintä”.</string>
+    <string name="switch_title">Näppäinasettelun vaihto</string>
+    <string name="retry">Yritä uudelleen</string>
+    <string name="cancel">Peruuta</string>
+    <string name="pc_ran">Suoritettu</string>
+
+    <!-- Avaimen sormenjälki (kuten järjestelmän ikkunassa ”Sallitaanko USB-vianetsintä?”) -->
+    <string name="fingerprint">RebuttonMi-avaimen sormenjälki:\n%1$s\nSalli vain, jos sormenjälki täsmää.</string>
+    <string name="fingerprint_pending">Valmistellaan RebuttonMi-avainta…</string>
+</resources>

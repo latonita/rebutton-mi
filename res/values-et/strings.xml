@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Paigutuse variandid -->
+    <string name="layout_global">Xiaomi – globaalne</string>
+    <string name="layout_global_desc">Enamik pulte: Netflixi ja Prime Video nupud (ka Mi/PatchWall, YouTube, Live TV, Hotstar, kui need on olemas)</string>
+    <string name="layout_russia">Xiaomi – Venemaa</string>
+    <string name="layout_russia_desc">Valige see ainult siis, kui pultil on ivi / Okko / Kinopoisk nupud</string>
+
+    <!-- Nuppude nimed -->
+    <string name="btn_netflix">Netflixi nupp</string>
+    <string name="btn_prime">Prime Video nupp</string>
+    <string name="btn_mi">Mi / PatchWall nupp</string>
+    <string name="btn_youtube">YouTube\'i nupp</string>
+    <string name="btn_live">Live TV nupp</string>
+    <string name="btn_hotstar">Hotstari nupp</string>
+    <string name="btn_ivi">ivi nupp</string>
+    <string name="btn_okko">Okko nupp</string>
+    <string name="btn_kinopoisk">Kinopoiski nupp</string>
+    <string name="btn_rutube">Rutube\'i nupp</string>
+    <string name="slot_generic">Nupp %1$d</string>
+
+    <!-- Üldine -->
+    <string name="do_nothing">Ära tee midagi</string>
+    <string name="app_not_installed">%1$s (pole installitud)</string>
+    <string name="next">Edasi</string>
+    <string name="back">Tagasi</string>
+    <string name="finish">Valmis</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ konflikt</string>
+    <string name="conflict_explain">⚠ Ka %2$s reageerib klahvile, mis on „%1$s“ taga. Android võib kuvada valiku või avada hoopis rakenduse %2$s. Selle parandamiseks keelake või desinstallige %2$s.</string>
+
+    <!-- Viisard: tervitus -->
+    <string name="step_of">Samm %1$d/%2$d</string>
+    <string name="welcome_title">Tere tulemast kasutama rakendust RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi abil saate valida, mida Xiaomi pulti rakendusnupud avavad, näiteks Netflix ja Prime Video.\n\nXiaomi süsteem püüab need nupud kinni enne, kui ükski rakendus neid näeb, seega tavalised klahvide ümbermääramise rakendused ei saa neid muuta. RebuttonMi installib pultile väikese klahvipaigutuse, mis nimetab nupud kõigepealt ümber. Seejärel edastab Android iga vajutuse rakendusele RebuttonMi, mis avab teie valitud rakenduse.\n\nSeadistamine võtab mõne minuti ja seda on vaja teha ainult üks kord.</string>
+    <string name="welcome_start">Alusta seadistamist</string>
+
+    <!-- Viisard: paigutus -->
+    <string name="layout_title">Milline pult teil on?</string>
+    <string name="layout_body">Vaadake pultil olevaid rakendusnuppe. Kui sellel on ivi, Okko või Kinopoiski nupud, valige Venemaa. Muul juhul jätke globaalne, isegi kui teleri keeleks on vene keel. Järgmistes sammudes testitakse iga nuppu, nii et vale valik on kergesti märgatav.</string>
+    <string name="layout_suggested">Puldi tüüp teleri andmetel: %1$s.</string>
+    <string name="remote_unknown">teadmata</string>
+
+    <!-- Viisard: ühendamine -->
+    <string name="connect_title">Klahvipaigutuse installimine</string>
+    <string name="connect_body">Android lubab pultile klahvipaigutuse määrata ainult süsteemi silujal. RebuttonMi saab seda teha sellest telerist, ühe korra:\n\n1. Avage Seaded → Seadme eelistused → Teave ja klõpsake 7 korda valikul „Android TV OS-i järk“, et avada Arendaja valikud.\n2. Minge tagasi jaotisse Seadme eelistused → Arendaja valikud ja lülitage sisse valik „USB silumine“. (Mõnes teises teleris on selle nimi „Võrgusilumine“ või „ADB silumine“.)\n3. Tulge siia tagasi ja vajutage Ühenda.</string>
+    <string name="open_settings">Ava Seaded</string>
+    <string name="connect">Ühenda</string>
+    <string name="state_idle">Pole veel ühendatud.</string>
+    <string name="state_connecting">Ühendamine selle teleri silujaga…</string>
+    <string name="state_waiting">Vajutage dialoogis „Luba“ ja märkige „Luba alati sellest arvutist“.</string>
+    <string name="state_running">Ühendatud. Klahvipaigutuse installimine…</string>
+    <string name="state_done">✓ Klahvipaigutus on pultile installitud.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Ühendusest keelduti. Valik „USB silumine“ näib olevat välja lülitatud. Lülitage see Arendaja valikutes sisse ja proovige uuesti.</string>
+    <string name="err_denied">Ühendust ei lubatud. Vajutage uuesti Ühenda ja valige teleris „Luba“.</string>
+    <string name="err_timeout">Siluja ei vasta. Kontrollige, kas valik „USB silumine“ on sisse lülitatud, ja proovige uuesti.</string>
+    <string name="err_no_remote">Xiaomi pulti ei leitud. Veenduge, et pult on seotud, vajutage sellel mis tahes nuppu ja proovige uuesti.</string>
+    <string name="err_generic">Midagi läks valesti: %1$s</string>
+    <string name="pc_toggle_show">Täpsem: kasutan arvutit</string>
+    <string name="pc_toggle_hide">Peida arvuti juhised</string>
+    <string name="pc_body">Ühendage adb-ga arvutist teleriga (adb connect &lt;teleri aadress&gt;:5555) ja käivitage need kaks rida (teine adb shelli sees):</string>
+    <string name="pc_continue">Käivitatud, jätka</string>
+    <string name="connect_continue">Jätka</string>
+
+    <!-- Viisard: nuppude test -->
+    <string name="test_title">Nuppude testimine</string>
+    <string name="test_progress">Nupp %1$d/%2$d</string>
+    <string name="test_press">Vajutage nüüd: %1$s</string>
+    <string name="test_waiting">Ootan… %1$d s</string>
+    <string name="test_ok">✓ Tuvastatud.</string>
+    <string name="test_timeout">Ei tuvastatud. Vajutage Proovi uuesti või jätke see nupp vahele.</string>
+    <string name="test_wrong">See oli: %1$s. Vajutage: %2$s.</string>
+    <string name="test_retry">Proovi uuesti</string>
+    <string name="test_skip">Jäta vahele (säilita)</string>
+    <string name="test_missing">Minu pultil seda pole</string>
+    <string name="test_none_title">Ühtegi nuppu ei kinnitatud</string>
+    <string name="test_none_body">Ühtegi nuppu ei tuvastatud. Võib-olla pole klahvipaigutus installitud. Minge tagasi ja ühendage uuesti või kasutage arvuti käsku.</string>
+
+    <!-- Viisard: määramine -->
+    <string name="assign_title">Rakenduste valimine</string>
+    <string name="assign_body">Valige nupp, et määrata, millise rakenduse see avab.</string>
+
+    <!-- Viisard: valmis -->
+    <string name="done_title">Kõik on valmis</string>
+    <string name="done_body">Nupud on valmis ja töötavad ka pärast taaskäivitamist.\n\nValiku „USB silumine“ saate Arendaja valikutes uuesti välja lülitada; RebuttonMi ei vaja seda enam. Seda on vaja ainult seadistuse kordamiseks või ümbermääramise eemaldamiseks.\n\nValikute muutmiseks avage RebuttonMi rakenduste loendist.</string>
+    <string name="open_dev_settings">Ava Arendaja valikud</string>
+
+    <!-- Seaded -->
+    <string name="settings_subtitle">Valige, mida iga puldi nupp avab.</string>
+    <string name="settings_none">Ühtegi nuppu pole veel seadistatud. Puldi testimiseks käivitage seadistamine.</string>
+    <string name="show_all">Kuva kõik nupud</string>
+    <string name="show_confirmed">Kuva ainult minu nupud</string>
+    <string name="not_confirmed">%1$s   (testimata)</string>
+    <string name="run_setup">Seadista uuesti</string>
+    <string name="remove">Eemalda ümbermääramine</string>
+    <string name="check_status">Kontrolli paigutuse olekut</string>
+    <string name="status_unknown">Paigutuse olek: teadmata. Kasutage valikut „Kontrolli paigutuse olekut“ (vajab valikut „USB silumine“).</string>
+    <string name="status_applied">Paigutuse olek: %1$s on pultile rakendatud (kontrollitud: %2$s).</string>
+    <string name="status_removed">Paigutuse olek: pole rakendatud; pult kasutab Xiaomi vaikenuppe (kontrollitud: %1$s).</string>
+    <string name="status_other">Paigutuse olek: pult kasutab teist paigutust (kontrollitud: %1$s).</string>
+    <string name="status_checking">Kontrollimine…</string>
+    <string name="removing">Eemaldamine…</string>
+    <string name="remove_done">✓ Ümbermääramine on eemaldatud. Nupud töötavad nagu varem.</string>
+    <string name="adb_unreachable_title">Silujaga ei saa ühendust</string>
+    <string name="adb_unreachable_body">%1$s\n\nLülitage Arendaja valikutes sisse valik „USB silumine“ ja proovige uuesti või käivitage see arvutist:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">See teler pakub ainult sidumisega valikut „Juhtmevaba silumine“, mida RebuttonMi kasutada ei saa. Lülitage selle asemel sisse valik „USB silumine“ või kasutage arvutit.</string>
+
+    <!-- PatchWall = Esita/Peata -->
+    <string name="layout_global_media">Xiaomi – globaalne, PatchWall = Esita/Peata</string>
+    <string name="layout_russia_media">Xiaomi – Venemaa, PatchWall = Esita/Peata</string>
+    <string name="media_play_pause">▶❚❚ Esita / Peata (meedia)</string>
+    <string name="xiaomi_default">Xiaomi vaikeseade (muutmata)</string>
+    <string name="media_note">Mi / PatchWall nupp võib toimida ka meedia klahvina Esita/Peata. Selle valimisel lülitub pult teisele klahvipaigutusele, mis vajab veel kord valikut „USB silumine“.</string>
+    <string name="switch_title">Klahvipaigutuse vahetamine</string>
+    <string name="retry">Proovi uuesti</string>
+    <string name="cancel">Tühista</string>
+    <string name="pc_ran">Käivitatud</string>
+
+    <!-- Võtme sõrmejälg (nagu süsteemidialoogis „Kas lubada USB-silumine?“) -->
+    <string name="fingerprint">RebuttonMi võtme sõrmejälg:\n%1$s\nLubage ainult siis, kui sõrmejälg ühtib.</string>
+    <string name="fingerprint_pending">RebuttonMi võtme ettevalmistamine…</string>
+</resources>

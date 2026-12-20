@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Varianty rozložení -->
+    <string name="layout_global">Xiaomi – globální</string>
+    <string name="layout_global_desc">Většina ovladačů: tlačítka Netflix a Prime Video (a také Mi/PatchWall, YouTube, Live TV, Hotstar, pokud jsou)</string>
+    <string name="layout_russia">Xiaomi – Rusko</string>
+    <string name="layout_russia_desc">Zvolte jen tehdy, když má ovladač tlačítka ivi / Okko / Kinopoisk</string>
+
+    <!-- Názvy tlačítek -->
+    <string name="btn_netflix">Tlačítko Netflix</string>
+    <string name="btn_prime">Tlačítko Prime Video</string>
+    <string name="btn_mi">Tlačítko Mi / PatchWall</string>
+    <string name="btn_youtube">Tlačítko YouTube</string>
+    <string name="btn_live">Tlačítko Live TV</string>
+    <string name="btn_hotstar">Tlačítko Hotstar</string>
+    <string name="btn_ivi">Tlačítko ivi</string>
+    <string name="btn_okko">Tlačítko Okko</string>
+    <string name="btn_kinopoisk">Tlačítko Kinopoisk</string>
+    <string name="btn_rutube">Tlačítko Rutube</string>
+    <string name="slot_generic">Tlačítko %1$d</string>
+
+    <!-- Společné -->
+    <string name="do_nothing">Nic nedělat</string>
+    <string name="app_not_installed">%1$s (není nainstalováno)</string>
+    <string name="next">Další</string>
+    <string name="back">Zpět</string>
+    <string name="finish">Dokončit</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ konflikt</string>
+    <string name="conflict_explain">⚠ %2$s také reaguje na klávesu za položkou „%1$s“. Android může zobrazit výběr aplikace nebo místo toho otevřít %2$s. Opravíte to tak, že %2$s deaktivujete nebo odinstalujete.</string>
+
+    <!-- Průvodce: úvod -->
+    <string name="step_of">Krok %1$d z %2$d</string>
+    <string name="welcome_title">Vítá vás RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi vám umožní zvolit, co otevírají tlačítka aplikací na ovladači Xiaomi, například Netflix a Prime Video.\n\nSystém Xiaomi tato tlačítka zachytí dřív, než je uvidí jakákoli aplikace, takže běžné aplikace pro přemapování kláves je nemohou změnit. RebuttonMi pro ovladač nainstaluje malé rozložení kláves, které tlačítka nejdřív přejmenuje. Potom Android předá každé stisknutí aplikaci RebuttonMi a ta otevře vybranou aplikaci.\n\nNastavení trvá pár minut a stačí ho provést jednou.</string>
+    <string name="welcome_start">Zahájit nastavení</string>
+
+    <!-- Průvodce: rozložení -->
+    <string name="layout_title">Jaký máte ovladač?</string>
+    <string name="layout_body">Podívejte se na tlačítka aplikací na ovladači. Pokud má tlačítka ivi, Okko nebo Kinopoisk, zvolte Rusko. Jinak ponechte globální, i když je televize nastavená na ruštinu. V dalších krocích se každé tlačítko otestuje, takže chybu snadno poznáte.</string>
+    <string name="layout_suggested">Typ ovladače podle televize: %1$s.</string>
+    <string name="remote_unknown">neznámý</string>
+
+    <!-- Průvodce: připojení -->
+    <string name="connect_title">Instalace rozložení kláves</string>
+    <string name="connect_body">Android dovolí přiřadit ovladači rozložení kláves jen systémovému ladicímu nástroji. RebuttonMi to může udělat přímo z této televize, jednou:\n\n1. Otevřete Nastavení → Předvolby zařízení → O zařízení a sedmkrát klikněte na „Sestavení operačního systému Android TV“, abyste odemkli nabídku Pro vývojáře.\n2. Vraťte se do Předvolby zařízení → Pro vývojáře a zapněte „Ladění přes USB“. (Na některých jiných televizích se tato možnost jmenuje „Ladění přes síť“ nebo „Ladění ADB“.)\n3. Vraťte se sem a stiskněte Připojit.</string>
+    <string name="open_settings">Otevřít Nastavení</string>
+    <string name="connect">Připojit</string>
+    <string name="state_idle">Zatím nepřipojeno.</string>
+    <string name="state_connecting">Připojování k ladicímu nástroji této televize…</string>
+    <string name="state_waiting">V dialogu stiskněte „Povolit“ a zaškrtněte „Vždy povolit z tohoto počítače“.</string>
+    <string name="state_running">Připojeno. Instalace rozložení kláves…</string>
+    <string name="state_done">✓ Rozložení kláves je na ovladači nainstalováno.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Připojení odmítnuto. Ladění přes USB je zřejmě vypnuté. Zapněte ho v nabídce Pro vývojáře a zkuste to znovu.</string>
+    <string name="err_denied">Připojení nebylo povoleno. Stiskněte znovu Připojit a na televizi zvolte „Povolit“.</string>
+    <string name="err_timeout">Ladicí nástroj neodpovídá. Zkontrolujte, že je ladění přes USB zapnuté, a zkuste to znovu.</string>
+    <string name="err_no_remote">Nebyl nalezen žádný ovladač Xiaomi. Ujistěte se, že je ovladač spárovaný, stiskněte na něm libovolné tlačítko a zkuste to znovu.</string>
+    <string name="err_generic">Něco se pokazilo: %1$s</string>
+    <string name="pc_toggle_show">Pokročilé: použiji počítač</string>
+    <string name="pc_toggle_hide">Skrýt pokyny pro počítač</string>
+    <string name="pc_body">Na počítači s adb se připojte k televizi (adb connect &lt;adresa TV&gt;:5555) a spusťte tyto dva řádky (druhý uvnitř adb shell):</string>
+    <string name="pc_continue">Hotovo, pokračovat</string>
+    <string name="connect_continue">Pokračovat</string>
+
+    <!-- Průvodce: test tlačítek -->
+    <string name="test_title">Test tlačítek</string>
+    <string name="test_progress">Tlačítko %1$d z %2$d</string>
+    <string name="test_press">Nyní stiskněte: %1$s</string>
+    <string name="test_waiting">Čekání… %1$d s</string>
+    <string name="test_ok">✓ Rozpoznáno.</string>
+    <string name="test_timeout">Nerozpoznáno. Stiskněte Opakovat, nebo toto tlačítko přeskočte.</string>
+    <string name="test_wrong">To bylo: %1$s. Stiskněte: %2$s.</string>
+    <string name="test_retry">Opakovat</string>
+    <string name="test_skip">Přeskočit (ponechat)</string>
+    <string name="test_missing">Můj ovladač ho nemá</string>
+    <string name="test_none_title">Žádné tlačítko nepotvrzeno</string>
+    <string name="test_none_body">Nebylo rozpoznáno žádné tlačítko. Rozložení kláves možná není nainstalované. Vraťte se a připojte se znovu, nebo použijte příkaz z počítače.</string>
+
+    <!-- Průvodce: přiřazení -->
+    <string name="assign_title">Výběr aplikací</string>
+    <string name="assign_body">Vyberte tlačítko a zvolte, jakou aplikaci otevře.</string>
+
+    <!-- Průvodce: hotovo -->
+    <string name="done_title">Vše je připraveno</string>
+    <string name="done_body">Tlačítka jsou připravená a fungují i po restartu.\n\nLadění přes USB teď můžete v nabídce Pro vývojáře zase vypnout; RebuttonMi ho už nepotřebuje. Budete ho potřebovat jen pro nové nastavení nebo odebrání přemapování.\n\nVýběr změníte tak, že otevřete RebuttonMi ze seznamu aplikací.</string>
+    <string name="open_dev_settings">Otevřít nabídku Pro vývojáře</string>
+
+    <!-- Nastavení -->
+    <string name="settings_subtitle">Zvolte, co otevírá každé tlačítko ovladače.</string>
+    <string name="settings_none">Zatím nejsou nastavena žádná tlačítka. Spusťte nastavení a otestujte ovladač.</string>
+    <string name="show_all">Zobrazit všechna tlačítka</string>
+    <string name="show_confirmed">Zobrazit jen moje tlačítka</string>
+    <string name="not_confirmed">%1$s   (netestováno)</string>
+    <string name="run_setup">Spustit nastavení znovu</string>
+    <string name="remove">Odebrat přemapování</string>
+    <string name="check_status">Zkontrolovat rozložení</string>
+    <string name="status_unknown">Stav rozložení: neznámý. Použijte „Zkontrolovat rozložení“ (vyžaduje ladění přes USB).</string>
+    <string name="status_applied">Stav rozložení: %1$s je přiřazeno ovladači (kontrola: %2$s).</string>
+    <string name="status_removed">Stav rozložení: nepřiřazeno; ovladač používá výchozí tlačítka Xiaomi (kontrola: %1$s).</string>
+    <string name="status_other">Stav rozložení: ovladač používá jiné rozložení (kontrola: %1$s).</string>
+    <string name="status_checking">Kontrola…</string>
+    <string name="removing">Odebírání…</string>
+    <string name="remove_done">✓ Přemapování odebráno. Tlačítka fungují jako dřív.</string>
+    <string name="adb_unreachable_title">Ladicí nástroj není dostupný</string>
+    <string name="adb_unreachable_body">%1$s\n\nZapněte Ladění přes USB v nabídce Pro vývojáře a zkuste to znovu, nebo spusťte toto z počítače:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Tato televize nabízí jen „Bezdrátové ladění“ s párováním, které RebuttonMi nemůže použít. Zapněte místo toho „Ladění přes USB“, nebo použijte počítač.</string>
+
+    <!-- PatchWall = Přehrát/Pozastavit -->
+    <string name="layout_global_media">Xiaomi – globální, PatchWall = Přehrát/Pozastavit</string>
+    <string name="layout_russia_media">Xiaomi – Rusko, PatchWall = Přehrát/Pozastavit</string>
+    <string name="media_play_pause">▶❚❚ Přehrát / Pozastavit (média)</string>
+    <string name="xiaomi_default">Výchozí Xiaomi (beze změny)</string>
+    <string name="media_note">Tlačítko Mi / PatchWall může fungovat i jako mediální klávesa Přehrát/Pozastavit. Tato volba přepne ovladač na jiné rozložení kláves, k čemuž je ještě jednou potřeba ladění přes USB.</string>
+    <string name="switch_title">Přepínání rozložení kláves</string>
+    <string name="retry">Opakovat</string>
+    <string name="cancel">Zrušit</string>
+    <string name="pc_ran">Hotovo</string>
+
+    <!-- Otisk klíče (jako v systémovém dialogu „Povolit ladění přes USB?“) -->
+    <string name="fingerprint">Otisk klíče RebuttonMi:\n%1$s\nPovolte jen tehdy, když otisk souhlasí.</string>
+    <string name="fingerprint_pending">Příprava klíče RebuttonMi…</string>
+</resources>

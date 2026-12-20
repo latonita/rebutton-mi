@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Layout-Varianten -->
+    <string name="layout_global">Xiaomi – global</string>
+    <string name="layout_global_desc">Die meisten Fernbedienungen: Netflix- und Prime-Video-Taste (dazu Mi/PatchWall, YouTube, Live TV, Hotstar, falls vorhanden)</string>
+    <string name="layout_russia">Xiaomi – Russland</string>
+    <string name="layout_russia_desc">Nur wählen, wenn deine Fernbedienung Tasten für ivi / Okko / Kinopoisk hat</string>
+
+    <!-- Tastennamen -->
+    <string name="btn_netflix">Netflix-Taste</string>
+    <string name="btn_prime">Prime-Video-Taste</string>
+    <string name="btn_mi">Mi-/PatchWall-Taste</string>
+    <string name="btn_youtube">YouTube-Taste</string>
+    <string name="btn_live">Live-TV-Taste</string>
+    <string name="btn_hotstar">Hotstar-Taste</string>
+    <string name="btn_ivi">ivi-Taste</string>
+    <string name="btn_okko">Okko-Taste</string>
+    <string name="btn_kinopoisk">Kinopoisk-Taste</string>
+    <string name="btn_rutube">Rutube-Taste</string>
+    <string name="slot_generic">Taste %1$d</string>
+
+    <!-- Allgemein -->
+    <string name="do_nothing">Nichts tun</string>
+    <string name="app_not_installed">%1$s (nicht installiert)</string>
+    <string name="next">Weiter</string>
+    <string name="back">Zurück</string>
+    <string name="finish">Fertig</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ Konflikt</string>
+    <string name="conflict_explain">⚠ %2$s reagiert ebenfalls auf die Taste hinter „%1$s“. Android zeigt dann eventuell eine Auswahl oder öffnet stattdessen %2$s. Zur Abhilfe %2$s deaktivieren oder deinstallieren.</string>
+
+    <!-- Assistent: Willkommen -->
+    <string name="step_of">Schritt %1$d von %2$d</string>
+    <string name="welcome_title">Willkommen bei RebuttonMi</string>
+    <string name="welcome_body">Mit RebuttonMi legst du fest, was die App-Tasten deiner Xiaomi-Fernbedienung öffnen, etwa Netflix und Prime Video.\n\nDas Xiaomi-System fängt diese Tasten ab, bevor eine App sie sieht. Normale Tasten-Umbelegungs-Apps können sie deshalb nicht ändern. RebuttonMi installiert für die Fernbedienung ein kleines Tastenlayout, das die Tasten vorher umbenennt. Danach gibt Android jeden Tastendruck an RebuttonMi weiter, und RebuttonMi öffnet die gewählte App.\n\nDie Einrichtung dauert ein paar Minuten und ist nur einmal nötig.</string>
+    <string name="welcome_start">Einrichtung starten</string>
+
+    <!-- Assistent: Layout -->
+    <string name="layout_title">Welche Fernbedienung hast du?</string>
+    <string name="layout_body">Sieh dir die App-Tasten auf deiner Fernbedienung an. Hat sie Tasten für ivi, Okko oder Kinopoisk, wähle Russland. Sonst bleib bei global, auch wenn der Fernseher auf Russisch eingestellt ist. In den nächsten Schritten wird jede Taste getestet, ein Fehler fällt also schnell auf.</string>
+    <string name="layout_suggested">Fernbedienungstyp laut Fernseher: %1$s.</string>
+    <string name="remote_unknown">unbekannt</string>
+
+    <!-- Assistent: Verbinden -->
+    <string name="connect_title">Tastenlayout installieren</string>
+    <string name="connect_body">Android lässt nur den System-Debugger der Fernbedienung ein Tastenlayout zuweisen. RebuttonMi kann das einmalig direkt von diesem Fernseher aus tun:\n\n1. Öffne Einstellungen → Geräteeinstellungen → Info und klicke 7-mal auf „Android TV-Betriebssystem-Build“, um die Entwickleroptionen freizuschalten.\n2. Geh zurück zu Geräteeinstellungen → Entwickleroptionen und aktiviere „USB-Debugging“. (Auf manchen anderen Fernsehern heißt es „Netzwerk-Debugging“ oder „ADB-Debugging“.)\n3. Komm hierher zurück und drücke auf Verbinden.</string>
+    <string name="open_settings">Einstellungen öffnen</string>
+    <string name="connect">Verbinden</string>
+    <string name="state_idle">Noch nicht verbunden.</string>
+    <string name="state_connecting">Verbindung zum Debugger dieses Fernsehers…</string>
+    <string name="state_waiting">Drücke im Dialog auf „Erlauben“ und setze das Häkchen bei „Von diesem Computer immer zulassen“.</string>
+    <string name="state_running">Verbunden. Tastenlayout wird installiert…</string>
+    <string name="state_done">✓ Das Tastenlayout ist auf der Fernbedienung installiert.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Verbindung abgelehnt. USB-Debugging scheint aus zu sein. Aktiviere es in den Entwickleroptionen und versuche es erneut.</string>
+    <string name="err_denied">Die Verbindung wurde nicht zugelassen. Drücke noch einmal auf Verbinden und wähle auf dem Fernseher „Erlauben“.</string>
+    <string name="err_timeout">Keine Antwort vom Debugger. Prüfe, ob USB-Debugging aktiv ist, und versuche es erneut.</string>
+    <string name="err_no_remote">Keine Xiaomi-Fernbedienung gefunden. Prüfe, ob die Fernbedienung gekoppelt ist, drücke eine beliebige Taste darauf und versuche es erneut.</string>
+    <string name="err_generic">Etwas ist schiefgelaufen: %1$s</string>
+    <string name="pc_toggle_show">Erweitert: Ich nutze einen PC</string>
+    <string name="pc_toggle_hide">PC-Anleitung ausblenden</string>
+    <string name="pc_body">Verbinde dich auf einem Computer mit adb mit dem Fernseher (adb connect &lt;TV-Adresse&gt;:5555) und führe diese zwei Zeilen aus (die zweite innerhalb von adb shell):</string>
+    <string name="pc_continue">Ausgeführt, weiter</string>
+    <string name="connect_continue">Weiter</string>
+
+    <!-- Assistent: Tastentest -->
+    <string name="test_title">Tasten testen</string>
+    <string name="test_progress">Taste %1$d von %2$d</string>
+    <string name="test_press">Drücke jetzt: %1$s</string>
+    <string name="test_waiting">Warte… %1$d s</string>
+    <string name="test_ok">✓ Erkannt.</string>
+    <string name="test_timeout">Nicht erkannt. Drücke auf Wiederholen oder überspringe diese Taste.</string>
+    <string name="test_wrong">Das war: %1$s. Drücke: %2$s.</string>
+    <string name="test_retry">Wiederholen</string>
+    <string name="test_skip">Überspringen (behalten)</string>
+    <string name="test_missing">Gibt es auf meiner Fernbedienung nicht</string>
+    <string name="test_none_title">Keine Taste bestätigt</string>
+    <string name="test_none_body">Keine der Tasten wurde erkannt. Vielleicht ist das Tastenlayout nicht installiert. Geh zurück und verbinde dich erneut oder nutze den PC-Befehl.</string>
+
+    <!-- Assistent: Zuweisen -->
+    <string name="assign_title">Apps wählen</string>
+    <string name="assign_body">Wähle eine Taste, um festzulegen, welche App sie öffnet.</string>
+
+    <!-- Assistent: Fertig -->
+    <string name="done_title">Alles bereit</string>
+    <string name="done_body">Deine Tasten sind eingerichtet und funktionieren auch nach einem Neustart.\n\nDu kannst USB-Debugging in den Entwickleroptionen wieder ausschalten; RebuttonMi braucht es nicht mehr. Nötig ist es nur, um die Einrichtung erneut auszuführen oder die Umbelegung zu entfernen.\n\nÖffne RebuttonMi aus der App-Liste, um deine Auswahl zu ändern.</string>
+    <string name="open_dev_settings">Entwickleroptionen öffnen</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_subtitle">Wähle, was jede Taste der Fernbedienung öffnet.</string>
+    <string name="settings_none">Noch keine Tasten eingerichtet. Starte die Einrichtung, um deine Fernbedienung zu testen.</string>
+    <string name="show_all">Alle Tasten anzeigen</string>
+    <string name="show_confirmed">Nur meine Tasten anzeigen</string>
+    <string name="not_confirmed">%1$s   (nicht getestet)</string>
+    <string name="run_setup">Einrichtung erneut starten</string>
+    <string name="remove">Umbelegung entfernen</string>
+    <string name="check_status">Layoutstatus prüfen</string>
+    <string name="status_unknown">Layoutstatus: unbekannt. Nutze „Layoutstatus prüfen“ (erfordert USB-Debugging).</string>
+    <string name="status_applied">Layoutstatus: %1$s ist der Fernbedienung zugewiesen (Stand: %2$s).</string>
+    <string name="status_removed">Layoutstatus: nicht zugewiesen; die Fernbedienung nutzt die Xiaomi-Standardtasten (Stand: %1$s).</string>
+    <string name="status_other">Layoutstatus: Die Fernbedienung nutzt ein anderes Layout (Stand: %1$s).</string>
+    <string name="status_checking">Wird geprüft…</string>
+    <string name="removing">Wird entfernt…</string>
+    <string name="remove_done">✓ Umbelegung entfernt. Die Tasten funktionieren wie vorher.</string>
+    <string name="adb_unreachable_title">Debugger nicht erreichbar</string>
+    <string name="adb_unreachable_body">%1$s\n\nAktiviere USB-Debugging in den Entwickleroptionen und versuche es erneut, oder führe Folgendes auf einem PC aus:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Dieser Fernseher bietet nur „Kabelloses Debugging“ mit Kopplung an, das RebuttonMi nicht nutzen kann. Aktiviere stattdessen „USB-Debugging“ oder nutze einen PC.</string>
+
+    <!-- PatchWall = Wiedergabe/Pause -->
+    <string name="layout_global_media">Xiaomi – global, PatchWall = Wiedergabe/Pause</string>
+    <string name="layout_russia_media">Xiaomi – Russland, PatchWall = Wiedergabe/Pause</string>
+    <string name="media_play_pause">▶❚❚ Wiedergabe / Pause (Medien)</string>
+    <string name="xiaomi_default">Xiaomi-Standard (keine Änderung)</string>
+    <string name="media_note">Die Mi-/PatchWall-Taste kann auch als Medientaste Wiedergabe/Pause dienen. Dafür wechselt die Fernbedienung zu einem anderen Tastenlayout, wofür noch einmal USB-Debugging nötig ist.</string>
+    <string name="switch_title">Tastenlayout wird gewechselt</string>
+    <string name="retry">Wiederholen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="pc_ran">Ausgeführt</string>
+
+    <!-- Schlüssel-Fingerabdruck (wie im Systemdialog „USB-Debugging zulassen?“) -->
+    <string name="fingerprint">Fingerabdruck des RebuttonMi-Schlüssels:\n%1$s\nNur zulassen, wenn der Fingerabdruck übereinstimmt.</string>
+    <string name="fingerprint_pending">RebuttonMi-Schlüssel wird vorbereitet…</string>
+</resources>

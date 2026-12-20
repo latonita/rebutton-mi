@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Warianty układu -->
+    <string name="layout_global">Xiaomi – globalny</string>
+    <string name="layout_global_desc">Większość pilotów: przyciski Netflix i Prime Video (oraz Mi/PatchWall, YouTube, Live TV, Hotstar, jeśli są)</string>
+    <string name="layout_russia">Xiaomi – Rosja</string>
+    <string name="layout_russia_desc">Wybierz tylko wtedy, gdy pilot ma przyciski ivi / Okko / Kinopoisk</string>
+
+    <!-- Nazwy przycisków -->
+    <string name="btn_netflix">Przycisk Netflix</string>
+    <string name="btn_prime">Przycisk Prime Video</string>
+    <string name="btn_mi">Przycisk Mi / PatchWall</string>
+    <string name="btn_youtube">Przycisk YouTube</string>
+    <string name="btn_live">Przycisk Live TV</string>
+    <string name="btn_hotstar">Przycisk Hotstar</string>
+    <string name="btn_ivi">Przycisk ivi</string>
+    <string name="btn_okko">Przycisk Okko</string>
+    <string name="btn_kinopoisk">Przycisk Kinopoisk</string>
+    <string name="btn_rutube">Przycisk Rutube</string>
+    <string name="slot_generic">Przycisk %1$d</string>
+
+    <!-- Wspólne -->
+    <string name="do_nothing">Nic nie rób</string>
+    <string name="app_not_installed">%1$s (niezainstalowana)</string>
+    <string name="next">Dalej</string>
+    <string name="back">Wstecz</string>
+    <string name="finish">Zakończ</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ konflikt</string>
+    <string name="conflict_explain">⚠ %2$s też reaguje na klawisz, który kryje się za „%1$s”. Android może pokazać wybór aplikacji albo otworzyć %2$s. Aby to naprawić, wyłącz lub odinstaluj %2$s.</string>
+
+    <!-- Kreator: powitanie -->
+    <string name="step_of">Krok %1$d z %2$d</string>
+    <string name="welcome_title">Witamy w RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi pozwala wybrać, co otwierają przyciski aplikacji na pilocie Xiaomi, na przykład Netflix i Prime Video.\n\nSystem Xiaomi przechwytuje te przyciski, zanim zobaczy je jakakolwiek aplikacja, więc zwykłe aplikacje do zmiany klawiszy nie mogą ich zmienić. RebuttonMi instaluje dla pilota mały układ klawiszy, który najpierw zmienia nazwy przycisków. Potem Android przekazuje każde naciśnięcie do RebuttonMi, a ta otwiera wybraną aplikację.\n\nKonfiguracja trwa kilka minut i trzeba ją zrobić tylko raz.</string>
+    <string name="welcome_start">Rozpocznij konfigurację</string>
+
+    <!-- Kreator: układ -->
+    <string name="layout_title">Jaki masz pilot?</string>
+    <string name="layout_body">Spójrz na przyciski aplikacji na pilocie. Jeśli ma przyciski ivi, Okko lub Kinopoisk, wybierz Rosję. W przeciwnym razie zostaw globalny, nawet jeśli telewizor jest ustawiony na rosyjski. W kolejnych krokach każdy przycisk jest testowany, więc błąd łatwo zauważyć.</string>
+    <string name="layout_suggested">Typ pilota według telewizora: %1$s.</string>
+    <string name="remote_unknown">nieznany</string>
+
+    <!-- Kreator: połączenie -->
+    <string name="connect_title">Zainstaluj układ klawiszy</string>
+    <string name="connect_body">Android pozwala przypisać pilotowi układ klawiszy tylko systemowemu debugerowi. RebuttonMi może to zrobić z tego telewizora, jednorazowo:\n\n1. Otwórz Ustawienia → Ustawienia urządzenia → Informacje i kliknij 7 razy „Kompilacja systemu operacyjnego Android TV”, aby odblokować Opcje programistyczne.\n2. Wróć do Ustawienia urządzenia → Opcje programistyczne i włącz „Debugowanie USB”. (Na niektórych innych telewizorach ta opcja nazywa się „Debugowanie przez sieć” albo „Debugowanie ADB”.)\n3. Wróć tutaj i naciśnij Połącz.</string>
+    <string name="open_settings">Otwórz Ustawienia</string>
+    <string name="connect">Połącz</string>
+    <string name="state_idle">Jeszcze nie połączono.</string>
+    <string name="state_connecting">Łączenie z debugerem tego telewizora…</string>
+    <string name="state_waiting">Naciśnij „Zezwalaj” w oknie i zaznacz „Zawsze zezwalaj z tego komputera”.</string>
+    <string name="state_running">Połączono. Instalowanie układu klawiszy…</string>
+    <string name="state_done">✓ Układ klawiszy jest zainstalowany na pilocie.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Połączenie odrzucone. Debugowanie USB jest chyba wyłączone. Włącz je w Opcjach programistycznych i spróbuj ponownie.</string>
+    <string name="err_denied">Połączenie nie zostało dozwolone. Naciśnij ponownie Połącz i wybierz „Zezwalaj” na telewizorze.</string>
+    <string name="err_timeout">Brak odpowiedzi debugera. Sprawdź, czy debugowanie USB jest włączone, i spróbuj ponownie.</string>
+    <string name="err_no_remote">Nie znaleziono pilota Xiaomi. Upewnij się, że pilot jest sparowany, naciśnij na nim dowolny przycisk i spróbuj ponownie.</string>
+    <string name="err_generic">Coś poszło nie tak: %1$s</string>
+    <string name="pc_toggle_show">Zaawansowane: użyję komputera</string>
+    <string name="pc_toggle_hide">Ukryj instrukcje dla komputera</string>
+    <string name="pc_body">Na komputerze z adb połącz się z telewizorem (adb connect &lt;adres TV&gt;:5555), a potem uruchom te dwie linie (drugą wewnątrz adb shell):</string>
+    <string name="pc_continue">Gotowe, dalej</string>
+    <string name="connect_continue">Dalej</string>
+
+    <!-- Kreator: test przycisków -->
+    <string name="test_title">Test przycisków</string>
+    <string name="test_progress">Przycisk %1$d z %2$d</string>
+    <string name="test_press">Naciśnij teraz: %1$s</string>
+    <string name="test_waiting">Czekam… %1$d s</string>
+    <string name="test_ok">✓ Wykryto.</string>
+    <string name="test_timeout">Nie wykryto. Naciśnij Ponów albo pomiń ten przycisk.</string>
+    <string name="test_wrong">To był: %1$s. Naciśnij: %2$s.</string>
+    <string name="test_retry">Ponów</string>
+    <string name="test_skip">Pomiń (zostaw)</string>
+    <string name="test_missing">Mój pilot go nie ma</string>
+    <string name="test_none_title">Nie potwierdzono żadnego przycisku</string>
+    <string name="test_none_body">Nie wykryto żadnego przycisku. Układ klawiszy może nie być zainstalowany. Wróć i połącz się ponownie albo użyj polecenia z komputera.</string>
+
+    <!-- Kreator: przypisanie -->
+    <string name="assign_title">Wybierz aplikacje</string>
+    <string name="assign_body">Wybierz przycisk, aby wybrać aplikację, którą otwiera.</string>
+
+    <!-- Kreator: gotowe -->
+    <string name="done_title">Gotowe</string>
+    <string name="done_body">Przyciski są gotowe i działają także po ponownym uruchomieniu.\n\nMożesz z powrotem wyłączyć Debugowanie USB w Opcjach programistycznych; RebuttonMi go już nie potrzebuje. Będzie potrzebne tylko do ponownej konfiguracji albo usunięcia zmiany przycisków.\n\nAby zmienić wybór, otwórz RebuttonMi z listy aplikacji.</string>
+    <string name="open_dev_settings">Otwórz Opcje programistyczne</string>
+
+    <!-- Ustawienia -->
+    <string name="settings_subtitle">Wybierz, co otwiera każdy przycisk pilota.</string>
+    <string name="settings_none">Żaden przycisk nie jest jeszcze skonfigurowany. Uruchom konfigurację, aby przetestować pilota.</string>
+    <string name="show_all">Pokaż wszystkie przyciski</string>
+    <string name="show_confirmed">Pokaż tylko moje przyciski</string>
+    <string name="not_confirmed">%1$s   (nieprzetestowany)</string>
+    <string name="run_setup">Uruchom konfigurację ponownie</string>
+    <string name="remove">Usuń zmianę przycisków</string>
+    <string name="check_status">Sprawdź stan układu</string>
+    <string name="status_unknown">Stan układu: nieznany. Użyj „Sprawdź stan układu” (wymaga debugowania USB).</string>
+    <string name="status_applied">Stan układu: %1$s jest przypisany do pilota (sprawdzono: %2$s).</string>
+    <string name="status_removed">Stan układu: nieprzypisany; pilot używa domyślnych przycisków Xiaomi (sprawdzono: %1$s).</string>
+    <string name="status_other">Stan układu: pilot używa innego układu (sprawdzono: %1$s).</string>
+    <string name="status_checking">Sprawdzanie…</string>
+    <string name="removing">Usuwanie…</string>
+    <string name="remove_done">✓ Zmiana przycisków usunięta. Przyciski działają jak wcześniej.</string>
+    <string name="adb_unreachable_title">Nie można połączyć się z debugerem</string>
+    <string name="adb_unreachable_body">%1$s\n\nWłącz Debugowanie USB w Opcjach programistycznych i spróbuj ponownie albo uruchom to z komputera:</string>
+    <string name="ok">OK</string>
+    <string name="err_tls">Ten telewizor oferuje tylko „Debugowanie bezprzewodowe” z parowaniem, którego RebuttonMi nie może użyć. Włącz zamiast tego „Debugowanie USB” albo użyj komputera.</string>
+
+    <!-- PatchWall = Odtwórz/Wstrzymaj -->
+    <string name="layout_global_media">Xiaomi – globalny, PatchWall = Odtwórz/Wstrzymaj</string>
+    <string name="layout_russia_media">Xiaomi – Rosja, PatchWall = Odtwórz/Wstrzymaj</string>
+    <string name="media_play_pause">▶❚❚ Odtwórz / Wstrzymaj (multimedia)</string>
+    <string name="xiaomi_default">Domyślnie Xiaomi (bez zmian)</string>
+    <string name="media_note">Przycisk Mi / PatchWall może też działać jako klawisz multimedialny Odtwórz/Wstrzymaj. Ten wybór przełącza pilota na inny układ klawiszy, co jeszcze raz wymaga debugowania USB.</string>
+    <string name="switch_title">Zmiana układu klawiszy</string>
+    <string name="retry">Ponów</string>
+    <string name="cancel">Anuluj</string>
+    <string name="pc_ran">Gotowe</string>
+
+    <!-- Odcisk klucza (jak w oknie systemowym „Zezwolić na debugowanie USB?”) -->
+    <string name="fingerprint">Odcisk klucza RebuttonMi:\n%1$s\nZezwól tylko wtedy, gdy odcisk się zgadza.</string>
+    <string name="fingerprint_pending">Przygotowywanie klucza RebuttonMi…</string>
+</resources>

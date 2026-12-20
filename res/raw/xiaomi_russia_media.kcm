@@ -1,0 +1,23 @@
+# RebuttonMi overlay: Xiaomi remotes, Russian variant, PatchWall = Play/Pause.
+# Same as xiaomi_russia.kcm plus the Mi/PatchWall button sending a real
+# MEDIA_PLAY_PAUSE to the foreground player.
+# Renames app-button scancodes to Android app-launch keys before Xiaomi's
+# window policy sees them. AOSP then starts RebuttonMi's trampoline activity.
+type OVERLAY
+
+# Netflix -> CALCULATOR (slot 1)
+map key 416 CALCULATOR
+map key 240 CALCULATOR
+# Prime Video -> CALENDAR (slot 2)
+map key 207 CALENDAR
+# ivi -> CONTACTS (slot 3)
+map key 433 CONTACTS
+# Okko -> ENVELOPE (slot 4)
+map key 152 ENVELOPE
+# Kinopoisk -> MUSIC (slot 5)
+map key 579 MUSIC
+# Rutube -> EXPLORER (slot 6)
+map key 426 EXPLORER
+# Mi / PatchWall -> media Play/Pause
+map key 150 MEDIA_PLAY_PAUSE
+map key 580 MEDIA_PLAY_PAUSE

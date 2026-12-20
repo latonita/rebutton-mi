@@ -1,0 +1,29 @@
+# build output
+build/
+build-sh/
+*.apk
+*.apk.idsig
+*.dex
+
+# signing material: never commit
+*.jks
+*.keystore
+signing.local
+
+# adb test harness outputs
+test-adb/out/
+test-adb/build/
+test-adb/*.class
+test-adb/adbkey*
+adbkey
+adbkey.pub
+
+# local machine
+*.png.tmp
+.idea/
+*.iml
+local.properties
+
+# emulator logs
+test-emu/*.log
+test-emu/shots/

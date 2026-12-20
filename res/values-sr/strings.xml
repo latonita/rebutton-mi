@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Варијанте распореда -->
+    <string name="layout_global">Xiaomi – глобални</string>
+    <string name="layout_global_desc">Већина даљинских: дугмад Netflix и Prime Video (и Mi/PatchWall, YouTube, Live TV, Hotstar ако постоје)</string>
+    <string name="layout_russia">Xiaomi – Русија</string>
+    <string name="layout_russia_desc">Изаберите ово само ако даљински има дугмад ivi / Okko / Kinopoisk</string>
+
+    <!-- Називи дугмади -->
+    <string name="btn_netflix">Дугме Netflix</string>
+    <string name="btn_prime">Дугме Prime Video</string>
+    <string name="btn_mi">Дугме Mi / PatchWall</string>
+    <string name="btn_youtube">Дугме YouTube</string>
+    <string name="btn_live">Дугме Live TV</string>
+    <string name="btn_hotstar">Дугме Hotstar</string>
+    <string name="btn_ivi">Дугме ivi</string>
+    <string name="btn_okko">Дугме Okko</string>
+    <string name="btn_kinopoisk">Дугме Kinopoisk</string>
+    <string name="btn_rutube">Дугме Rutube</string>
+    <string name="slot_generic">Дугме %1$d</string>
+
+    <!-- Опште -->
+    <string name="do_nothing">Не ради ништа</string>
+    <string name="app_not_installed">%1$s (није инсталирано)</string>
+    <string name="next">Даље</string>
+    <string name="back">Назад</string>
+    <string name="finish">Заврши</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ сукоб</string>
+    <string name="conflict_explain">⚠ %2$s такође реагује на тастер иза ставке „%1$s“. Android може да прикаже избор апликације или да отвори %2$s. Да бисте то решили, онемогућите или деинсталирајте %2$s.</string>
+
+    <!-- Чаробњак: добродошлица -->
+    <string name="step_of">Корак %1$d од %2$d</string>
+    <string name="welcome_title">Добро дошли у RebuttonMi</string>
+    <string name="welcome_body">RebuttonMi вам омогућава да изаберете шта отварају дугмад за апликације на Xiaomi даљинском, на пример Netflix и Prime Video.\n\nXiaomi систем пресреће ова дугмад пре него што их било која апликација види, па их обичне апликације за промену тастера не могу променити. RebuttonMi за даљински инсталира мали распоред тастера који прво преименује дугмад. После тога Android сваки притисак прослеђује апликацији RebuttonMi, која отвара апликацију коју сте изабрали.\n\nПодешавање траје неколико минута и потребно је само једном.</string>
+    <string name="welcome_start">Започни подешавање</string>
+
+    <!-- Чаробњак: распоред -->
+    <string name="layout_title">Који даљински имате?</string>
+    <string name="layout_body">Погледајте дугмад за апликације на даљинском. Ако има дугмад ivi, Okko или Kinopoisk, изаберите Русију. У супротном оставите глобални, чак и ако је ТВ подешен на руски. У следећим корацима свако дугме се тестира, па се погрешан избор лако примети.</string>
+    <string name="layout_suggested">Тип даљинског према ТВ-у: %1$s.</string>
+    <string name="remote_unknown">непознат</string>
+
+    <!-- Чаробњак: повезивање -->
+    <string name="connect_title">Инсталирајте распоред тастера</string>
+    <string name="connect_body">Android дозвољава само системском програму за отклањање грешака да даљинском додели распоред тастера. RebuttonMi то може да уради са овог ТВ-а, једном:\n\n1. Отворите Подешавања → Подешавања уређаја → Основни подаци и кликните 7 пута на „Верзија оперативног система Android TV-а“ да бисте откључали Опције за програмере.\n2. Вратите се на Подешавања уређаја → Опције за програмере и укључите „Отклањање USB грешака“. (На неким другим ТВ-има ова опција се зове „Отклањање грешака преко мреже“ или „ADB отклањање грешака“.)\n3. Вратите се овде и притисните Повежи.</string>
+    <string name="open_settings">Отвори Подешавања</string>
+    <string name="connect">Повежи</string>
+    <string name="state_idle">Још није повезано.</string>
+    <string name="state_connecting">Повезивање са програмом за отклањање грешака на овом ТВ-у…</string>
+    <string name="state_waiting">Притисните „Дозволи“ у дијалогу и означите „Увек дозволи са овог рачунара“.</string>
+    <string name="state_running">Повезано. Инсталира се распоред тастера…</string>
+    <string name="state_done">✓ Распоред тастера је инсталиран на даљинском.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Веза је одбијена. Изгледа да је отклањање USB грешака искључено. Укључите га у Опцијама за програмере и покушајте поново.</string>
+    <string name="err_denied">Веза није дозвољена. Поново притисните Повежи и изаберите „Дозволи“ на ТВ-у.</string>
+    <string name="err_timeout">Нема одговора од програма за отклањање грешака. Проверите да ли је отклањање USB грешака укључено и покушајте поново.</string>
+    <string name="err_no_remote">Xiaomi даљински није пронађен. Уверите се да је даљински упарен, притисните било које дугме на њему и покушајте поново.</string>
+    <string name="err_generic">Дошло је до грешке: %1$s</string>
+    <string name="pc_toggle_show">Напредно: користићу рачунар</string>
+    <string name="pc_toggle_hide">Сакриј упутства за рачунар</string>
+    <string name="pc_body">На рачунару са adb-ом повежите се са ТВ-ом (adb connect &lt;адреса ТВ-а&gt;:5555), а затим покрените ова два реда (други унутар adb shell):</string>
+    <string name="pc_continue">Покренуто, настави</string>
+    <string name="connect_continue">Настави</string>
+
+    <!-- Чаробњак: тест дугмади -->
+    <string name="test_title">Тестирајте дугмад</string>
+    <string name="test_progress">Дугме %1$d од %2$d</string>
+    <string name="test_press">Сада притисните: %1$s</string>
+    <string name="test_waiting">Чека се… %1$d с</string>
+    <string name="test_ok">✓ Препознато.</string>
+    <string name="test_timeout">Није препознато. Притисните Покушај поново или прескочите ово дугме.</string>
+    <string name="test_wrong">То је било: %1$s. Притисните: %2$s.</string>
+    <string name="test_retry">Покушај поново</string>
+    <string name="test_skip">Прескочи (задржи)</string>
+    <string name="test_missing">Мој даљински га нема</string>
+    <string name="test_none_title">Ниједно дугме није потврђено</string>
+    <string name="test_none_body">Ниједно дугме није препознато. Можда распоред тастера није инсталиран. Вратите се и поново се повежите или употребите команду са рачунара.</string>
+
+    <!-- Чаробњак: додела -->
+    <string name="assign_title">Изаберите апликације</string>
+    <string name="assign_body">Изаберите дугме да бисте одредили коју апликацију отвара.</string>
+
+    <!-- Чаробњак: готово -->
+    <string name="done_title">Све је спремно</string>
+    <string name="done_body">Дугмад су подешена и раде и после поновног покретања.\n\nОтклањање USB грешака сада можете да искључите у Опцијама за програмере; RebuttonMi га више не користи. Потребно је само ако поново покрећете подешавање или уклањате промену дугмади.\n\nОтворите RebuttonMi са листе апликација да бисте променили избор.</string>
+    <string name="open_dev_settings">Отвори Опције за програмере</string>
+
+    <!-- Подешавања -->
+    <string name="settings_subtitle">Изаберите шта отвара свако дугме на даљинском.</string>
+    <string name="settings_none">Још ниједно дугме није подешено. Покрените подешавање да бисте тестирали даљински.</string>
+    <string name="show_all">Прикажи сву дугмад</string>
+    <string name="show_confirmed">Прикажи само моја дугмад</string>
+    <string name="not_confirmed">%1$s   (није тестирано)</string>
+    <string name="run_setup">Поново покрени подешавање</string>
+    <string name="remove">Уклони промену дугмади</string>
+    <string name="check_status">Провери стање распореда</string>
+    <string name="status_unknown">Стање распореда: непознато. Употребите „Провери стање распореда“ (потребно је отклањање USB грешака).</string>
+    <string name="status_applied">Стање распореда: %1$s је примењен на даљински (провера: %2$s).</string>
+    <string name="status_removed">Стање распореда: није примењен; даљински користи подразумевану Xiaomi дугмад (провера: %1$s).</string>
+    <string name="status_other">Стање распореда: даљински користи други распоред (провера: %1$s).</string>
+    <string name="status_checking">Провера…</string>
+    <string name="removing">Уклањање…</string>
+    <string name="remove_done">✓ Промена дугмади је уклоњена. Дугмад раде као пре.</string>
+    <string name="adb_unreachable_title">Програм за отклањање грешака није доступан</string>
+    <string name="adb_unreachable_body">%1$s\n\nУкључите отклањање USB грешака у Опцијама за програмере и покушајте поново или покрените ово са рачунара:</string>
+    <string name="ok">Потврди</string>
+    <string name="err_tls">Овај ТВ нуди само „Бежично отклањање грешака“ са упаривањем, које RebuttonMi не може да користи. Уместо тога укључите „Отклањање USB грешака“ или користите рачунар.</string>
+
+    <!-- PatchWall = Пусти/Паузирај -->
+    <string name="layout_global_media">Xiaomi – глобални, PatchWall = Пусти/Паузирај</string>
+    <string name="layout_russia_media">Xiaomi – Русија, PatchWall = Пусти/Паузирај</string>
+    <string name="media_play_pause">▶❚❚ Пусти / Паузирај (медији)</string>
+    <string name="xiaomi_default">Xiaomi подразумевано (без промене)</string>
+    <string name="media_note">Дугме Mi / PatchWall може да ради и као медијски тастер Пусти/Паузирај. Тај избор пребацује даљински на други распоред тастера, за шта је још једном потребно отклањање USB грешака.</string>
+    <string name="switch_title">Промена распореда тастера</string>
+    <string name="retry">Покушај поново</string>
+    <string name="cancel">Откажи</string>
+    <string name="pc_ran">Покренуто</string>
+
+    <!-- Отисак кључа (као у системском дијалогу „Желите ли да дозволите отклањање грешака на USB-у?“) -->
+    <string name="fingerprint">Отисак кључа апликације RebuttonMi:\n%1$s\nДозволите само ако се отисак подудара.</string>
+    <string name="fingerprint_pending">Припрема се кључ апликације RebuttonMi…</string>
+</resources>

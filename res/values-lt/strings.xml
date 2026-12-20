@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RebuttonMi</string>
+
+    <!-- Išdėstymo variantai -->
+    <string name="layout_global">Xiaomi – pasaulinis</string>
+    <string name="layout_global_desc">Dauguma pultelių: Netflix ir Prime Video mygtukai (taip pat Mi/PatchWall, YouTube, Live TV, Hotstar, jei yra)</string>
+    <string name="layout_russia">Xiaomi – Rusija</string>
+    <string name="layout_russia_desc">Rinkitės tik tada, jei pultelyje yra ivi / Okko / Kinopoisk mygtukai</string>
+
+    <!-- Mygtukų pavadinimai -->
+    <string name="btn_netflix">Netflix mygtukas</string>
+    <string name="btn_prime">Prime Video mygtukas</string>
+    <string name="btn_mi">Mi / PatchWall mygtukas</string>
+    <string name="btn_youtube">YouTube mygtukas</string>
+    <string name="btn_live">Live TV mygtukas</string>
+    <string name="btn_hotstar">Hotstar mygtukas</string>
+    <string name="btn_ivi">ivi mygtukas</string>
+    <string name="btn_okko">Okko mygtukas</string>
+    <string name="btn_kinopoisk">Kinopoisk mygtukas</string>
+    <string name="btn_rutube">Rutube mygtukas</string>
+    <string name="slot_generic">Mygtukas %1$d</string>
+
+    <!-- Bendra -->
+    <string name="do_nothing">Nieko nedaryti</string>
+    <string name="app_not_installed">%1$s (neįdiegta)</string>
+    <string name="next">Toliau</string>
+    <string name="back">Atgal</string>
+    <string name="finish">Baigti</string>
+    <string name="row_value">%1$s:   %2$s</string>
+    <string name="conflict_short">%1$s   ⚠ konfliktas</string>
+    <string name="conflict_explain">⚠ %2$s taip pat reaguoja į klavišą, esantį už „%1$s“. Android gali parodyti pasirinkimą arba atidaryti %2$s. Kad tai ištaisytumėte, išjunkite arba pašalinkite %2$s.</string>
+
+    <!-- Vedlys: pasisveikinimas -->
+    <string name="step_of">%1$d veiksmas iš %2$d</string>
+    <string name="welcome_title">Sveiki atvykę į RebuttonMi</string>
+    <string name="welcome_body">Su RebuttonMi galite pasirinkti, ką atidaro Xiaomi pultelio programų mygtukai, pvz., Netflix ir Prime Video.\n\nXiaomi sistema perima šiuos mygtukus anksčiau, nei juos pamato bet kuri programa, todėl įprastos klavišų perskyrimo programos jų pakeisti negali. RebuttonMi pulteliui įdiegia nedidelį klavišų išdėstymą, kuris pirmiausia pervadina mygtukus. Po to Android kiekvieną paspaudimą perduoda RebuttonMi, o ši atidaro jūsų pasirinktą programą.\n\nSąranka užtrunka kelias minutes ir jos reikia tik vieną kartą.</string>
+    <string name="welcome_start">Pradėti sąranką</string>
+
+    <!-- Vedlys: išdėstymas -->
+    <string name="layout_title">Kokį pultelį turite?</string>
+    <string name="layout_body">Pažiūrėkite į programų mygtukus pultelyje. Jei yra ivi, Okko ar Kinopoisk mygtukai, rinkitės Rusiją. Kitu atveju palikite pasaulinį, net jei televizoriaus kalba rusų. Kituose veiksmuose kiekvienas mygtukas bus išbandytas, tad klaidą bus lengva pastebėti.</string>
+    <string name="layout_suggested">Pultelio tipas pagal televizorių: %1$s.</string>
+    <string name="remote_unknown">nežinomas</string>
+
+    <!-- Vedlys: prisijungimas -->
+    <string name="connect_title">Klavišų išdėstymo diegimas</string>
+    <string name="connect_body">Android leidžia priskirti pulteliui klavišų išdėstymą tik sistemos derintuvei. RebuttonMi gali tai padaryti iš šio televizoriaus, vieną kartą:\n\n1. Atidarykite Nustatymai → Įrenginių nuostatos → Apie ir 7 kartus spustelėkite punktą „Android TV“ OS versija, kad atrakintumėte Kūrėjo parinktis.\n2. Grįžkite į Įrenginių nuostatos → Kūrėjo parinktys ir įjunkite parinktį „USB perkrova“. (Kai kuriuose kituose televizoriuose ji vadinama „Tinklo derinimas“ arba „ADB derinimas“.)\n3. Grįžkite čia ir paspauskite Prisijungti.</string>
+    <string name="open_settings">Atidaryti nustatymus</string>
+    <string name="connect">Prisijungti</string>
+    <string name="state_idle">Dar neprisijungta.</string>
+    <string name="state_connecting">Jungiamasi prie šio televizoriaus derintuvės…</string>
+    <string name="state_waiting">Dialogo lange paspauskite „Leisti“ ir pažymėkite „Visada leisti iš šio kompiuterio“.</string>
+    <string name="state_running">Prisijungta. Diegiamas klavišų išdėstymas…</string>
+    <string name="state_done">✓ Klavišų išdėstymas įdiegtas pulteliui.</string>
+    <string name="state_error">✗ %1$s</string>
+    <string name="err_refused">Ryšys atmestas. Panašu, kad parinktis „USB perkrova“ išjungta. Įjunkite ją Kūrėjo parinktyse ir bandykite dar kartą.</string>
+    <string name="err_denied">Ryšys neleistas. Dar kartą paspauskite Prisijungti ir televizoriuje pasirinkite „Leisti“.</string>
+    <string name="err_timeout">Derintuvė neatsako. Patikrinkite, ar įjungta parinktis „USB perkrova“, ir bandykite dar kartą.</string>
+    <string name="err_no_remote">Xiaomi pultelis nerastas. Įsitikinkite, kad pultelis susietas, paspauskite bet kurį jo mygtuką ir bandykite dar kartą.</string>
+    <string name="err_generic">Kažkas nepavyko: %1$s</string>
+    <string name="pc_toggle_show">Išplėstinė: naudosiu kompiuterį</string>
+    <string name="pc_toggle_hide">Slėpti kompiuterio instrukcijas</string>
+    <string name="pc_body">Kompiuteryje su adb prisijunkite prie televizoriaus (adb connect &lt;TV adresas&gt;:5555) ir įvykdykite šias dvi eilutes (antrąją adb shell viduje):</string>
+    <string name="pc_continue">Įvykdyta, tęsti</string>
+    <string name="connect_continue">Tęsti</string>
+
+    <!-- Vedlys: mygtukų bandymas -->
+    <string name="test_title">Mygtukų bandymas</string>
+    <string name="test_progress">Mygtukas %1$d iš %2$d</string>
+    <string name="test_press">Dabar paspauskite: %1$s</string>
+    <string name="test_waiting">Laukiama… %1$d s</string>
+    <string name="test_ok">✓ Aptikta.</string>
+    <string name="test_timeout">Neaptikta. Paspauskite Bandyti dar kartą arba praleiskite šį mygtuką.</string>
+    <string name="test_wrong">Paspaustas: %1$s. Paspauskite: %2$s.</string>
+    <string name="test_retry">Bandyti dar kartą</string>
+    <string name="test_skip">Praleisti (palikti)</string>
+    <string name="test_missing">Mano pultelyje jo nėra</string>
+    <string name="test_none_title">Nepatvirtintas nė vienas mygtukas</string>
+    <string name="test_none_body">Neaptiktas nė vienas mygtukas. Galbūt klavišų išdėstymas neįdiegtas. Grįžkite ir prisijunkite dar kartą arba naudokite kompiuterio komandą.</string>
+
+    <!-- Vedlys: priskyrimas -->
+    <string name="assign_title">Programų pasirinkimas</string>
+    <string name="assign_body">Pasirinkite mygtuką, kad nustatytumėte, kokią programą jis atidaro.</string>
+
+    <!-- Vedlys: baigta -->
+    <string name="done_title">Viskas paruošta</string>
+    <string name="done_body">Mygtukai paruošti ir veiks ir po paleidimo iš naujo.\n\nParinktį „USB perkrova“ Kūrėjo parinktyse dabar galite vėl išjungti; RebuttonMi jos nebereikia. Jos prireiks, tik jei vėl vykdysite sąranką arba pašalinsite perskyrimą.\n\nNorėdami pakeisti pasirinkimus, atidarykite RebuttonMi iš programų sąrašo.</string>
+    <string name="open_dev_settings">Atidaryti Kūrėjo parinktis</string>
+
+    <!-- Nustatymai -->
+    <string name="settings_subtitle">Pasirinkite, ką atidaro kiekvienas pultelio mygtukas.</string>
+    <string name="settings_none">Dar nenustatytas nė vienas mygtukas. Vykdykite sąranką, kad išbandytumėte pultelį.</string>
+    <string name="show_all">Rodyti visus mygtukus</string>
+    <string name="show_confirmed">Rodyti tik mano mygtukus</string>
+    <string name="not_confirmed">%1$s   (neišbandyta)</string>
+    <string name="run_setup">Vykdyti sąranką iš naujo</string>
+    <string name="remove">Pašalinti perskyrimą</string>
+    <string name="check_status">Tikrinti išdėstymo būseną</string>
+    <string name="status_unknown">Išdėstymo būsena: nežinoma. Naudokite „Tikrinti išdėstymo būseną“ (reikia parinkties „USB perkrova“).</string>
+    <string name="status_applied">Išdėstymo būsena: %1$s pritaikytas pulteliui (patikrinta: %2$s).</string>
+    <string name="status_removed">Išdėstymo būsena: nepritaikytas; pultelis naudoja numatytuosius Xiaomi mygtukus (patikrinta: %1$s).</string>
+    <string name="status_other">Išdėstymo būsena: pultelis naudoja kitą išdėstymą (patikrinta: %1$s).</string>
+    <string name="status_checking">Tikrinama…</string>
+    <string name="removing">Šalinama…</string>
+    <string name="remove_done">✓ Perskyrimas pašalintas. Mygtukai veikia kaip anksčiau.</string>
+    <string name="adb_unreachable_title">Nepavyksta pasiekti derintuvės</string>
+    <string name="adb_unreachable_body">%1$s\n\nĮjunkite parinktį „USB perkrova“ Kūrėjo parinktyse ir bandykite dar kartą arba įvykdykite tai iš kompiuterio:</string>
+    <string name="ok">Gerai</string>
+    <string name="err_tls">Šis televizorius siūlo tik parinktį „Belaidžio ryšio derinimas“ su susiejimu, kurios RebuttonMi naudoti negali. Vietoj to įjunkite parinktį „USB perkrova“ arba naudokite kompiuterį.</string>
+
+    <!-- PatchWall = Leisti/Pristabdyti -->
+    <string name="layout_global_media">Xiaomi – pasaulinis, PatchWall = Leisti/Pristabdyti</string>
+    <string name="layout_russia_media">Xiaomi – Rusija, PatchWall = Leisti/Pristabdyti</string>
+    <string name="media_play_pause">▶❚❚ Leisti / Pristabdyti (medija)</string>
+    <string name="xiaomi_default">Xiaomi numatytasis (be pakeitimų)</string>
+    <string name="media_note">Mi / PatchWall mygtukas gali veikti ir kaip medijos klavišas Leisti/Pristabdyti. Tai pasirinkus pulteliui priskiriamas kitas klavišų išdėstymas, todėl dar kartą reikės parinkties „USB perkrova“.</string>
+    <string name="switch_title">Klavišų išdėstymo keitimas</string>
+    <string name="retry">Bandyti dar kartą</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="pc_ran">Įvykdyta</string>
+
+    <!-- Rakto kontrolinis kodas (kaip sistemos dialoge „Leisti USB derinimą?“) -->
+    <string name="fingerprint">RebuttonMi rakto kontrolinis kodas:\n%1$s\nLeiskite, tik jei kontrolinis kodas sutampa.</string>
+    <string name="fingerprint_pending">Ruošiamas RebuttonMi raktas…</string>
+</resources>

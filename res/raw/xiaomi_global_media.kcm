@@ -1,0 +1,23 @@
+# RebuttonMi overlay: Xiaomi remotes, global variant, PatchWall = Play/Pause.
+# Same as xiaomi_global.kcm except that the Mi/PatchWall button sends a real
+# MEDIA_PLAY_PAUSE to the foreground player; the CONTACTS slot is unused.
+# Renames app-button scancodes to Android app-launch keys before Xiaomi's
+# window policy sees them. AOSP then starts RebuttonMi's trampoline activity.
+# Two "map key" lines may point at the same key code (different scancodes).
+type OVERLAY
+
+# Netflix -> CALCULATOR (slot 1)
+map key 416 CALCULATOR
+map key 240 CALCULATOR
+# Prime Video -> CALENDAR (slot 2)
+map key 207 CALENDAR
+# Mi / PatchWall -> media Play/Pause
+map key 150 MEDIA_PLAY_PAUSE
+map key 580 MEDIA_PLAY_PAUSE
+# YouTube / BUTTON_3 -> ENVELOPE (slot 4)
+map key 425 ENVELOPE
+map key 393 ENVELOPE
+# Live TV / BUTTON_4 -> MUSIC (slot 5)
+map key 399 MUSIC
+# Hotstar -> EXPLORER (slot 6)
+map key 421 EXPLORER
